@@ -1,0 +1,308 @@
+\begin{thebibliography}{38}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Abdi et~al.(2023)Abdi, Mohamed, and Sugow]{S013}
+Abdikafi~Hassan Abdi, Abdinur~Ali Mohamed, and Mohamed~Okash Sugow.
+\newblock Exploring the effects of climate change and government stability on
+  internal conflicts: evidence from selected sub-saharan african countries,
+  2023.
+\newblock URL \url{https://doi.org/10.1007/s11356-023-30574-w}.
+\newblock Environmental Science and Pollution Research.
+
+\bibitem[Arkhangelsky et~al.(2019)Arkhangelsky, Athey, Hirshberg, Imbens, and
+  Wager]{S027}
+Dmitry Arkhangelsky, Susan Athey, David Hirshberg, Guido Imbens, and Stefan
+  Wager.
+\newblock Synthetic difference in differences, 2019.
+\newblock URL \url{https://doi.org/10.3386/w25532}.
+\newblock National Bureau of Economic Research.
+
+\bibitem[Borusyak et~al.(2024)Borusyak, Jaravel, and Spiess]{S023}
+Kirill Borusyak, Xavier Jaravel, and Jann Spiess.
+\newblock Revisiting event-study designs: Robust and efficient estimation,
+  2024.
+\newblock URL \url{https://doi.org/10.1093/restud/rdae007}.
+\newblock Review of Economic Studies.
+
+\bibitem[Burke et~al.(2015)Burke, Hsiang, and Miguel]{S002}
+Marshall Burke, Solomon~M. Hsiang, and Edward Miguel.
+\newblock Climate and conflict, 2015.
+\newblock URL \url{https://doi.org/10.1146/annurev-economics-080614-115430}.
+\newblock Annual Review of Economics.
+
+\bibitem[Callaway et~al.(2024)Callaway, Goodman-Bacon, and Sant'Anna]{S040}
+Brantly Callaway, Andrew Goodman-Bacon, and Pedro H.~C. Sant'Anna.
+\newblock Event studies with a continuous treatment, 2024.
+\newblock URL \url{https://doi.org/10.1257/pandp.20241047}.
+\newblock AEA Papers and Proceedings.
+
+\bibitem[Cameron et~al.(2011)Cameron, Gelbach, and Miller]{S025}
+A.~Colin Cameron, Jonah~B. Gelbach, and Douglas~L. Miller.
+\newblock Robust inference with multiway clustering, 2011.
+\newblock URL \url{https://doi.org/10.1198/jbes.2010.07136}.
+\newblock Journal of Business \& Economic Statistics.
+
+\bibitem[de~Chaisemartin \& D’Haultfœuille(2022)de~Chaisemartin and
+  D’Haultfœuille]{S024}
+Clément de~Chaisemartin and Xavier D’Haultfœuille.
+\newblock Two-way fixed effects and differences-in-differences with
+  heterogeneous treatment effects: a survey, 2022.
+\newblock URL \url{https://doi.org/10.1093/ectj/utac017}.
+\newblock The Econometrics Journal.
+
+\bibitem[Eck(2012)]{S019}
+Kristine Eck.
+\newblock In data we trust? a comparison of ucdp ged and acled conflict events
+  datasets, 2012.
+\newblock URL \url{https://doi.org/10.1177/0010836711434463}.
+\newblock Cooperation and Conflict.
+
+\bibitem[Eyring et~al.(2016)Eyring, Bony, Meehl, Senior, Stevens, Stouffer, and
+  Taylor]{S039}
+Veronika Eyring, Sandrine Bony, Gerald~A. Meehl, Catherine~A. Senior, Bjorn
+  Stevens, Ronald~J. Stouffer, and Karl~E. Taylor.
+\newblock Overview of the coupled model intercomparison project phase 6 (cmip6)
+  experimental design and organization, 2016.
+\newblock URL \url{https://doi.org/10.5194/gmd-9-1937-2016}.
+\newblock Geoscientific Model Development.
+
+\bibitem[Freedman et~al.(2023)Freedman, Hollingsworth, Simon, Wing, and
+  Yozwiak]{S045}
+Seth~M. Freedman, Alex Hollingsworth, Kosali~I. Simon, Coady Wing, and Madeline
+  Yozwiak.
+\newblock Designing difference in difference studies with staggered treatment
+  adoption: Key concepts and practical guidelines, 2023.
+\newblock URL \url{https://doi.org/10.3386/w31842}.
+\newblock NBER Working Paper.
+
+\bibitem[Gkana \& Zachilas(2016)Gkana and Zachilas]{S032}
+A.~Gkana and L.~Zachilas.
+\newblock Re-evaluation of predictive models in light of new data: Sunspot
+  number version 2.0, 2016.
+\newblock URL \url{https://doi.org/10.1007/s11207-016-0965-3}.
+\newblock Solar Physics.
+
+\bibitem[Goodman-Bacon(2021)]{S021}
+Andrew Goodman-Bacon.
+\newblock Difference-in-differences with variation in treatment timing, 2021.
+\newblock URL \url{https://doi.org/10.1016/j.jeconom.2021.03.014}.
+\newblock Journal of Econometrics.
+
+\bibitem[Gudoshava et~al.(2022)Gudoshava, Wanzala, Thompson, Mwesigwa, Endris,
+  Segele, Hirons, Kipkogei, Mumbua, Njoka, Baraibar, de~Andrade, Woolnough,
+  Atheru, and Artan]{S016}
+Masilin Gudoshava, Maureen Wanzala, Elisabeth Thompson, Jasper Mwesigwa,
+  Hussen~Seid Endris, Zewdu Segele, Linda Hirons, Oliver Kipkogei, Charity
+  Mumbua, Wawira Njoka, Marta Baraibar, Felipe de~Andrade, Steve Woolnough,
+  Zachary Atheru, and Guleid Artan.
+\newblock Application of real time s2s forecasts over eastern africa in the
+  co-production of climate services, 2022.
+\newblock URL \url{https://doi.org/10.1016/j.cliser.2022.100319}.
+\newblock Climate Services.
+
+\bibitem[Hathaway(2015)]{S029}
+David~H. Hathaway.
+\newblock The solar cycle, 2015.
+\newblock URL \url{https://doi.org/10.1007/lrsp-2015-4}.
+\newblock Living Reviews in Solar Physics.
+
+\bibitem[Hegre et~al.(2019)Hegre, Allansson, Basedau, Colaresi, Croicu, Fjelde,
+  Hoyles, Hultman, Högbladh, Jansen, Mouhleb, Muhammad, Nilsson, Nygård,
+  Olafsdottir, Petrova, Randahl, Rød, Schneider, von Uexkull, and
+  Vestby]{S009}
+Håvard Hegre, Marie Allansson, Matthias Basedau, Michael Colaresi, Mihai
+  Croicu, Hanne Fjelde, Frederick Hoyles, Lisa Hultman, Stina Högbladh, Remco
+  Jansen, Naima Mouhleb, Sayyed~Auwn Muhammad, Desirée Nilsson,
+  Håvard~Mokleiv Nygård, Gudlaug Olafsdottir, Kristina Petrova, David
+  Randahl, Espen~Geelmuyden Rød, Gerald Schneider, Nina von Uexkull, and Jonas
+  Vestby.
+\newblock Views: A political violence early-warning system, 2019.
+\newblock URL \url{https://doi.org/10.1177/0022343319823860}.
+\newblock Journal of Peace Research.
+
+\bibitem[Hersbach et~al.(2020)Hersbach, Bell, Berrisford, Hirahara, Horányi,
+  Muñoz‐Sabater, Nicolas, Peubey, Radu, Schepers, Simmons, Soci, Abdalla,
+  Abellan, Balsamo, Bechtold, Biavati, Bidlot, Bonavita, Chiara, Dahlgren, Dee,
+  Diamantakis, Dragani, Flemming, Forbes, Fuentes, Geer, Haimberger, Healy,
+  Hogan, Hólm, Janisková, Keeley, Laloyaux, Lopez, Lupu, Radnoti, de~Rosnay,
+  Rozum, Vamborg, Villaume, and Thépaut]{S037}
+Hans Hersbach, Bill Bell, Paul Berrisford, Shoji Hirahara, András Horányi,
+  Joaquín Muñoz‐Sabater, Julien Nicolas, Carole Peubey, Raluca Radu, Dinand
+  Schepers, Adrian Simmons, Cornel Soci, Saleh Abdalla, Xavier Abellan,
+  Gianpaolo Balsamo, Peter Bechtold, Gionata Biavati, Jean Bidlot, Massimo
+  Bonavita, Giovanna~De Chiara, Per Dahlgren, Dick Dee, Michail Diamantakis,
+  Rossana Dragani, Johannes Flemming, Richard Forbes, Manuel Fuentes, Alan
+  Geer, Leo Haimberger, Sean Healy, Robin~J. Hogan, Elías Hólm, Marta
+  Janisková, Sarah Keeley, Patrick Laloyaux, Philippe Lopez, Cristina Lupu,
+  Gabor Radnoti, Patricia de~Rosnay, Iryna Rozum, Freja Vamborg, Sebastien
+  Villaume, and Jean‐Noël Thépaut.
+\newblock The era5 global reanalysis, 2020.
+\newblock URL \url{https://doi.org/10.1002/qj.3803}.
+\newblock Quarterly Journal of the Royal Meteorological Society.
+
+\bibitem[Herteux et~al.(2024)Herteux, Raeth, Martini, Baha, Koupparis, Lauzana,
+  and Piovani]{S034}
+Joschka Herteux, Christoph Raeth, Giulia Martini, Amine Baha, Kyriacos
+  Koupparis, Ilaria Lauzana, and Duccio Piovani.
+\newblock Forecasting trends in food security with real time data, 2024.
+\newblock URL \url{https://doi.org/10.1038/s43247-024-01698-9}.
+\newblock Communications Earth \& Environment.
+
+\bibitem[Hsiang et~al.(2011)Hsiang, Meng, and Cane]{S003}
+Solomon~M. Hsiang, Kyle~C. Meng, and Mark~A. Cane.
+\newblock Civil conflicts are associated with the global climate, 2011.
+\newblock URL \url{https://doi.org/10.1038/nature10311}.
+\newblock Nature.
+
+\bibitem[Hsiang et~al.(2013)Hsiang, Burke, and Miguel]{S001}
+Solomon~M. Hsiang, Marshall Burke, and Edward Miguel.
+\newblock Quantifying the influence of climate on human conflict, 2013.
+\newblock URL \url{https://doi.org/10.1126/science.1235367}.
+\newblock Science.
+
+\bibitem[Imai \& Kim(2020)Imai and Kim]{S026}
+Kosuke Imai and In~Song Kim.
+\newblock On the use of two-way fixed effects regression models for causal
+  inference with panel data, 2020.
+\newblock URL \url{https://doi.org/10.1017/pan.2020.33}.
+\newblock Political Analysis.
+
+\bibitem[Jaime et~al.(2022)Jaime, de~Perez, van Aalst, Raju, and
+  Sheaffer]{S015}
+Catalina Jaime, Erin~Coughlan de~Perez, Maarten van Aalst, Emmanuel Raju, and
+  Alexandra Sheaffer.
+\newblock What was known: Weather forecast availability and communication in
+  conflict-affected countries, 2022.
+\newblock URL \url{https://doi.org/10.1016/j.ijdrr.2022.103421}.
+\newblock International Journal of Disaster Risk Reduction.
+
+\bibitem[Jaime et~al.(2024)Jaime, de~Perez, van Aalst, and
+  Easton-Calabria]{S012}
+Catalina Jaime, Erin~Coughlan de~Perez, Maarten van Aalst, and Evan
+  Easton-Calabria.
+\newblock Beyond the forecast: knowledge gaps to anticipate disasters in armed
+  conflict areas with high forced displacement, 2024.
+\newblock URL \url{https://doi.org/10.1088/1748-9326/ad2023}.
+\newblock Environmental Research Letters.
+
+\bibitem[Li \& Lin(2024)Li and Lin]{S035}
+Xiaofeng Li and Lihua Lin.
+\newblock Identification of quantile treatment effects in
+  difference-in-differences settings with staggered adoption, 2024.
+\newblock URL \url{https://doi.org/10.1016/j.econlet.2024.111792}.
+\newblock Economics Letters.
+
+\bibitem[Mach et~al.(2019)Mach, Kraan, Adger, Buhaug, Burke, Fearon, Field,
+  Hendrix, Maystadt, O’Loughlin, Roessler, Scheffran, Schultz, and von
+  Uexkull]{S005}
+Katharine~J. Mach, Caroline~M. Kraan, W.~Neil Adger, Halvard Buhaug, Marshall
+  Burke, James~D. Fearon, Christopher~B. Field, Cullen~S. Hendrix,
+  Jean-Francois Maystadt, John O’Loughlin, Philip Roessler, Jürgen
+  Scheffran, Kenneth~A. Schultz, and Nina von Uexkull.
+\newblock Climate as a risk factor for armed conflict, 2019.
+\newblock URL \url{https://doi.org/10.1038/s41586-019-1300-6}.
+\newblock Nature.
+
+\bibitem[Maystadt \& Ecker(2014)Maystadt and Ecker]{S017}
+Jean-François Maystadt and Olivier Ecker.
+\newblock Extreme weather and civil war: Does drought fuel conflict in somalia
+  through livestock price shocks?, 2014.
+\newblock URL \url{https://doi.org/10.1093/ajae/aau010}.
+\newblock American Journal of Agricultural Economics.
+
+\bibitem[McGuirk \& Nunn(2024)McGuirk and Nunn]{S041}
+Eoin~F McGuirk and Nathan Nunn.
+\newblock Transhumant pastoralism, climate change, and conflict in africa,
+  2024.
+\newblock URL \url{https://doi.org/10.1093/restud/rdae027}.
+\newblock Review of Economic Studies.
+
+\bibitem[Muscheler et~al.(2016)Muscheler, Adolphi, Herbst, and Nilsson]{S031}
+Raimund Muscheler, Florian Adolphi, Konstantin Herbst, and Andreas Nilsson.
+\newblock The revised sunspot record in comparison to cosmogenic
+  radionuclide-based solar activity reconstructions, 2016.
+\newblock URL \url{https://doi.org/10.1007/s11207-016-0969-z}.
+\newblock Solar Physics.
+
+\bibitem[Petrovay(2010)]{S033}
+Kristóf Petrovay.
+\newblock Solar cycle prediction, 2010.
+\newblock URL \url{https://doi.org/10.12942/lrsp-2010-6}.
+\newblock Living Reviews in Solar Physics.
+
+\bibitem[Racek et~al.(2024)Racek, Thurner, Davidson, Zhu, and Kauermann]{S011}
+Daniel Racek, Paul~W. Thurner, Brittany~I. Davidson, Xiao~Xiang Zhu, and Göran
+  Kauermann.
+\newblock Conflict forecasting using remote sensing data: An application to the
+  syrian civil war, 2024.
+\newblock URL \url{https://doi.org/10.1016/j.ijforecast.2023.04.001}.
+\newblock International Journal of Forecasting.
+
+\bibitem[Raleigh et~al.(2010)Raleigh, Linke, Hegre, and Karlsen]{S018}
+Clionadh Raleigh, Andrew Linke, Håvard Hegre, and Joakim Karlsen.
+\newblock Introducing acled: An armed conflict location and event dataset,
+  2010.
+\newblock URL \url{https://doi.org/10.1177/0022343310378914}.
+\newblock Journal of Peace Research.
+
+\bibitem[Rød et~al.(2024)Rød, Gåsste, and Hegre]{S010}
+Espen~Geelmuyden Rød, Tim Gåsste, and Håvard Hegre.
+\newblock A review and comparison of conflict early warning systems, 2024.
+\newblock URL \url{https://doi.org/10.1016/j.ijforecast.2023.01.001}.
+\newblock International Journal of Forecasting.
+
+\bibitem[Schleussner et~al.(2016)Schleussner, Donges, Donner, and
+  Schellnhuber]{S006}
+Carl-Friedrich Schleussner, Jonathan~F. Donges, Reik~V. Donner, and
+  Hans~Joachim Schellnhuber.
+\newblock Armed-conflict risks enhanced by climate-related disasters in
+  ethnically fractionalized countries, 2016.
+\newblock URL \url{https://doi.org/10.1073/pnas.1601611113}.
+\newblock Proceedings of the National Academy of Sciences.
+
+\bibitem[Sun \& Abraham(2021)Sun and Abraham]{S022}
+Liyang Sun and Sarah Abraham.
+\newblock Estimating dynamic treatment effects in event studies with
+  heterogeneous treatment effects, 2021.
+\newblock URL \url{https://doi.org/10.1016/j.jeconom.2020.09.006}.
+\newblock Journal of Econometrics.
+
+\bibitem[Sundberg \& Melander(2013)Sundberg and Melander]{S020}
+Ralph Sundberg and Erik Melander.
+\newblock Introducing the ucdp georeferenced event dataset, 2013.
+\newblock URL \url{https://doi.org/10.1177/0022343313484347}.
+\newblock Journal of Peace Research.
+
+\bibitem[Tadesse(2023)]{S014}
+Habte Tadesse.
+\newblock Modelling conflict dynamics: Evidence from africa: What do the data
+  show via spatiotemporal global acled dataset?, 2023.
+\newblock URL \url{https://doi.org/10.1007/s12061-023-09522-1}.
+\newblock Applied Spatial Analysis and Policy.
+
+\bibitem[von Uexkull et~al.(2023)von Uexkull, Loy, and d'Errico]{S042}
+Nina von Uexkull, Agnese Loy, and Marco d'Errico.
+\newblock Climate, flood, and attitudes toward violence: micro-level evidence
+  from karamoja, uganda, 2023.
+\newblock URL \url{https://doi.org/10.1007/s10113-023-02054-x}.
+\newblock Regional Environmental Change.
+
+\bibitem[Wing et~al.(2024)Wing, Freedman, and Hollingsworth]{S044}
+Coady Wing, Seth~M. Freedman, and Alex Hollingsworth.
+\newblock Stacked difference-in-differences, 2024.
+\newblock URL \url{https://doi.org/10.3386/w32054}.
+\newblock NBER Working Paper.
+
+\bibitem[Öberg \& Yilmaz(2025)Öberg and Yilmaz]{S036}
+Magnus Öberg and Mert~Can Yilmaz.
+\newblock Measurement issues in conflict event data: Addressing some
+  misconceptions about what drives differences between human-coded event
+  datasets, 2025.
+\newblock URL \url{https://doi.org/10.1177/20531680251362440}.
+\newblock Research \& Politics.
+
+\end{thebibliography}

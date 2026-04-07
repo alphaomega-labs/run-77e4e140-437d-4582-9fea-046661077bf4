@@ -1,0 +1,19 @@
+[project]
+name = "sunspot-validation"
+version = "0.1.0"
+description = "Validation and experimentation package for sunspot-social tension hypotheses"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 220
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = false
+warn_return_any = false
+warn_unused_configs = true
+ignore_missing_imports = true

@@ -1,0 +1,11 @@
+{
+  "has_acled": false,
+  "has_ucdp": false,
+  "has_silso": true,
+  "silso_path": "experiments/sunspot_validation/iter_23/metadata/silso_monthly.csv",
+  "notes": [
+    "No local ACLED file found under resources/.",
+    "No local UCDP file found under resources/.",
+    "SILSO retrieved on 2026-04-07 from https://www.sidc.be/SILSO/INFO/snmstotcsv.php; sha256=dc6e68ae527fa4898ecdad5257ac6f5dcd3251e174b036ee288c636583f3b1aa"
+  ]
+}

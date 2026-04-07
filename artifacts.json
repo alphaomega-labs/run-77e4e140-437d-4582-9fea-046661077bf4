@@ -1,0 +1,13 @@
+{
+  "artifacts": [],
+  "code": [],
+  "experiments": "experiments",
+  "knowledge": "knowledge",
+  "latex_sources": "paper/main.tex",
+  "paper_data": "paper/data",
+  "paper_figures": "paper/figures",
+  "paper_pdf": "paper/main.pdf",
+  "paper_tables": "paper/tables",
+  "paper_thumbnail": "paper/thumbnail.png",
+  "sources": null
+}

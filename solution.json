@@ -1,0 +1,40 @@
+{
+  "abstract": null,
+  "artifacts": [
+    {
+      "kind": "github_repo",
+      "label": "GitHub Repo",
+      "uri": "https://github.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4"
+    },
+    {
+      "kind": "paper_pdf",
+      "label": "Paper PDF",
+      "uri": "https://raw.githubusercontent.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4/main/paper/main.pdf"
+    },
+    {
+      "kind": "paper_thumbnail",
+      "label": "Paper Thumbnail",
+      "uri": "https://raw.githubusercontent.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4/main/paper/thumbnail.png"
+    },
+    {
+      "kind": "latex_sources",
+      "label": "LaTeX Sources",
+      "uri": "https://github.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4/blob/main/paper/main.tex"
+    }
+  ],
+  "context_id": "77e4e140-437d-4582-9fea-046661077bf4",
+  "created_at": "2026-04-07 12:29:49.982815+00:00",
+  "paper_pdf_url": "https://raw.githubusercontent.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4/main/paper/main.pdf",
+  "paper_thumbnail_url": "https://raw.githubusercontent.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4/main/paper/thumbnail.png",
+  "parent_run_id": "f65e7518-7759-4b2b-8fb3-f8359878e093",
+  "pipeline_id": "77e4e140-437d-4582-9fea-046661077bf4",
+  "preview_run_id": "28c56024-bfcd-406f-abed-2196fec6a58f",
+  "published_run_id": "28c56024-bfcd-406f-abed-2196fec6a58f",
+  "repo_url": "https://github.com/alphaomega-labs/run-77e4e140-437d-4582-9fea-046661077bf4",
+  "request_text": null,
+  "root_run_id": "77e4e140-437d-4582-9fea-046661077bf4",
+  "run_id": "28c56024-bfcd-406f-abed-2196fec6a58f",
+  "session_id": "77e4e140-437d-4582-9fea-046661077bf4",
+  "title": null,
+  "updated_at": "2026-04-07 13:10:42.581415+00:00"
+}

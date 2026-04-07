@@ -1,0 +1,16 @@
+baseline,support_trim_rule,support_ratio
+callaway_santanna_like,20,0.9784057156618768
+callaway_santanna_like,30,0.9611623986513607
+callaway_santanna_like,50,0.9394878381632817
+did2s_like,20,0.9784057156618768
+did2s_like,30,0.9611623986513607
+did2s_like,50,0.9394878381632817
+no_solar_ablation,20,0.9784057156618768
+no_solar_ablation,30,0.9611623986513607
+no_solar_ablation,50,0.9394878381632817
+stacked_did_valid_control,20,0.9784057156618768
+stacked_did_valid_control,30,0.9611623986513607
+stacked_did_valid_control,50,0.9394878381632817
+twfe_event_study,20,0.9784057156618768
+twfe_event_study,30,0.9611623986513607
+twfe_event_study,50,0.9394878381632817

@@ -1,0 +1,574 @@
+Coversheet
+This is the accepted manuscript (post-print version) of the article.
+Contentwise, the post-print version is identical to the final published version, but
+there may be differences in typography and layout.
+How to cite this publication
+Please cite the final published version:
+Coppedge, M., Lindberg, S., Skaaning, S-E., & Teorell, J. (2016). Measuring High
+Level Democratic Principles using the V-Dem Data. International Political Science
+Review, 37(5), 580-593. DOI: 10.1177/0192512115622046
+
+Publication metadata
+Title:
+
+Measuring High Level Democratic Principles using the VDem Data
+
+Author(s):
+
+Coppedge, M., Lindberg, S., Skaaning, S-E., & Teorell, J.
+
+Journal:
+
+International Political Science Review, 37(5), 580-593
+
+DOI/Link:
+
+https://doi.org/10.1177/0192512115622046
+
+Document version:
+
+Accepted manuscript (post-print)
+
+General Rights
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright owners
+and it is a condition of accessing publications that users recognize and abide by the legal requirements associated with these rights.
+• Users may download and print one copy of any publication from the public portal for the purpose of private study or research.
+• You may not further distribute the material or use it for any profit-making activity or commercial gain
+• You may freely distribute the URL identifying the publication in the public portal
+If you believe that this document breaches copyright please contact us providing details, and we will remove access to the work immediately and
+investigate your claim.
+This coversheet template is made available by AU Library
+Version 1.0, October 2016
+
+Measuring High Level Democratic Principles using the V-Dem Data
+Michael Coppedge (coppedge.1@nd.edu)
+Professor, University of Notre Dame
+Staffan Lindberg (xlista@gu.se)
+Professor, University of Gothenburg
+Svend-Erik Skaaning (skaaning@ps.au.dk)
+Professor, Aarhus University
+Jan Teorell (jan.teorell@svet.lu.se)
+Professor, Lund University
+Bios
+Michael Coppedge is Professor of Political Science at the University of Notre Dame, a Faculty
+Fellow of the Kellogg Institute for International Studies, and one of the principal investigators of
+the Varieties of Democracy project. He is the author of Democratization and Research Methods and
+Strong Parties and Lame Ducks: Presidential Partyarchy and Factionalism in Venezuela, as well as many
+articles and chapters, including Coppedge, Alvarez, and Maldonado, Two Persistent Dimensions
+of Democracy: Contestation and Inclusiveness, Journal of Politics 70(3) (July 2008): 632-647.
+Staffan Lindberg is Professor of Political Science at the University of Gothenburg and one of the
+principal investigators of the Varieties of Democracy project. He is editor of Democratization by
+Elections: A New Mode of Transition? and author of Democracy and Elections in Africa. His articles on
+issues such as elections, women’s representation, political clientelism, voting behavior, party and
+electoral systems, democratization, and popular attitudes, have appeared in journals such as
+American Journal of Political Science, Journal of Politics, Perspectives on Politics, Political Science Quarterly,
+Party Politics, Electoral Studies, Studies in International Comparative Development, and Journal of Democracy.
+Svend-Erik Skaaning is Professor of Political Science at Aarhus University and one of the
+principal investigators of the Varieties of Democracy project. He is author of Requisites of
+Democracy, Democracy and Democratization in Comparative Perspective, and The Rule of Law, as well as
+articles on democracy, civil liberties, the rule of law, and comparative methods in journals such as
+Comparative Political Studies, Democratization, Political Research Quarterly, Perspectives on Politics, and
+Sociological Methods & Research.
+Jan Teorell is Professor of Political Science at Lund University and project manager (formerly
+principal investigator) of the Varieties of Democracy project. He is author of Determinants of
+Democratization: Explaining Regime Change in the World, 1972-2006, as well as articles on
+democratization, corruption, quality of government, and political participation, published in
+journals such as the American Political Science Review, Governance, Journal of Democracy, and Political
+Research Quarterly.
+Funding sources
+The research was supported by Riksbankens Jubileumsfond (M13-0559:1); the Swedish Research
+Council (2012-5562); and by the Knut & Alice Wallenberg Foundation.
+
+Abstract
+While the definition of extended conceptions of democracy has been widely discussed, the
+measurement of these constructs has not attracted similar attention. In this article we present
+new measures of polyarchy, liberal democracy, deliberative democracy, egalitarian democracy,
+and participatory democracy that cover most polities in the period 1900 to 2013. These indices
+are based on data from a large number of indicators collected through the Varieties of
+Democracy (V-Dem) project. We present and discuss the theoretical considerations and the
+concrete formula underlying the aggregation of indicators and components into high level
+measures of democracy. Moreover, it illustrates how these measures reflect variations in quality
+of democracy, given the respective ideals, in 2012. In the conclusion we urge scholars to make
+use of the rich dataset made available by V-Dem.
+Key words
+Varieties of Democracy, Measurement, Aggregation, Dataset
+
+2
+
+Introduction
+It is a widespread notion in democratic theory that democracy is more than elections. Theorists
+have suggested different models of democracy that seek to expand electoral definitions of
+democracy by emphasizing liberal constitutionalism, popular participation, socio-economic
+equality, or deliberation (Held 2006; Cunningham 2002; Coppedge et al. 2011). However, while
+the definition of extended conceptions of democracy has been discussed in a plethora of studies,
+the measurement of these constructs has not attracted similar attention. In fact, nearly all crossnational measures of democracy attempt to capture electoral or liberal definitions (Coppedge et al.
+2011; Munck 2009).1
+Partial exceptions do exist: The Discourse Quality Index is developed to reflect deliberative
+democracy (Steiner et al. 2004), and the Participation Enhanced Polity Scores are meant to
+capture participatory democracy (Moon et al. 2006). In addition, the democratic quality indices by
+Ringen (2007), Morlino (2011), Bühlmann et al. (2012), and the Bertelsmann Foundation (2014)
+go beyond electoral and liberal features and attempt also to measure egalitarian, deliberative,
+and/or participatory aspects of democracy. These are all praiseworthy endeavors, but there is
+clearly room to improve the validity and reliability of measurement (see Munck 2016; Jäckle et al.
+2012; Coppedge et al. 2015a) and to capture these diverse aspects of democracy in a more
+extensive set of countries and years using a wide range of disaggregate indicator. To illustrate, the
+Discourse Quality Index has mainly been used to analyze parliamentary debates in a few Western
+countries; the Participation Enhanced Polity Scores merely multiply the original Polity scores
+with the electoral turnout rate; Ringen’s index of “good” democracies only covers 25 countries in
+one year; the scope of Morlino’s overview is 1989-2010, while the Democracy Barometer
+provides values for 70 countries since 1990, and the Bertelsmann Transformation Index just
+offers biennial scores for developing and transformation countries since 2003.
+Against this backdrop, we present new measures of polyarchy, liberal democracy,
+deliberative democracy, egalitarian democracy, and participatory democracy. These indices are
+based on data from a large number of indicators collected through the Varieties of Democracy
+project (see Coppedge et al. 2015b; Lindberg et al. 2014; www.V-Dem.net), drawn from a global
+sample of 173 countries in 1900-2012. In what follows we briefly describe the V-Dem dataset
+with a special emphasis on the indicators and components tapping into liberal, egalitarian,
+participatory, and deliberative aspects of political regimes. Next, we discuss the theoretical
+considerations and the concrete formula linked to our aggregation of these aspects with
+polyarchy into high-level measures of liberal democracy, egalitarian democracy, participatory
+democracy, and deliberative democracy. Finally, we illustrate how these measures reflect
+
+3
+
+variations in quality of democracy, given the respective ideals, in the year 2012.
+
+The Varieties of Democracy (V-Dem) dataset
+Three features in particular distinguish V-Dem data from other democracy measures. The first is
+radical disaggregation: The abstract theoretical principles of democracy are translated into more
+than 400 detailed questions with well-defined response categories or measurement scales.2 Second,
+the bulk of the data stems from almost 200 indicators collected from country experts, mostly
+academics from each country in question. The experts have been recruited based on their
+academic or other credentials as field experts in the area for which they code. (The questions are
+subdivided into 11 areas of expertise, and most experts code only up to three areas.) Typically, a
+minimum of five independent experts respond to each question for each country and year going
+back to 1900. Thus, more than 2,600 experts from countries over the entire globe have
+responded to the expert surveys.
+The experts have been selected carefully based on their background and expertise, but
+clearly exhibit varying levels of reliability and bias. In addition, some periods are naturally more
+unknown than others, varying both across country-years and different sets of indicators. To some
+extent, these issues are mitigated by not requiring coders to code years and countries they feel
+they do not know well. In addition, they have been asked to give their coding a “certainty score”.
+It is suggestive that very few coders provide ratings when they are less than 60 percent sure (on a
+0 to 100 percent scale). In addition, the V-Dem data are based on a third unique feature, namely
+the employment of custom-designed Bayesian ordinal item response theory (IRT) modeling
+techniques to calculate the point estimates for each country-year taking coder characteristics,
+biases, and cross-coder interreliability into account (see Pemstein et al. 2015). The modeling to
+achieve cross-country comparability is aided not the least by the fact that over 350 “lateral”
+coders have provided ratings for several countries (up to 15) for a single year, and almost 400
+“bridge” coders have coded more than one country over the entire period. The Bayesian
+approach also means that we can provide confidence levels for the more than 16,500 countryyear observations for each of the 176 expert-rated democracy indicators in the V-Dem dataset as
+well as for all indices. Hence, the users are not forced to rely on the unrealistic assumption that
+things are measured without error. Moreover, with regard to many variables and across most
+countries, coders tend to agree (and probably rightfully so) that countries were largely lacking in
+“democraticness” in the early 20th century. And because it is easier to code near the lowest (and
+highest) bounds, it is mostly less farfetched to code early years of the period than one might
+
+4
+
+think. As of October 2015, the V-Dem project has completed data collection for 173 countries or
+semi-sovereign territories.
+In this article we focus on the measurement of five key principles or traditions that offer
+distinctive approaches to defining democracy—electoral, liberal, participatory, deliberative, and
+egalitarian. There is a thin and a thick version for each principle. The thin version, which we refer
+to as its “component,” includes only the most distinctive attributes of that principle, minimizing
+its overlap with the other principles. Thus, we refer to a “liberal component,” a “deliberative
+component,” and so on, which are designed to be conceptually distinct even though they may be
+empirically correlated.3
+
+
+The electoral component of democracy embodies the core value of making rulers
+
+responsive to citizens through competition for the approval of a broad electorate during periodic
+elections. We have opted to capture Dahl’s (1998) concept of polyarchy, which identifies the
+following political institutions as constitutive of modern representative democracy: 1) elected
+officials, 2) free, fair, and frequent elections, 3) freedom of expression and alternative sources of
+information, 4) associational autonomy, and 5) inclusive citizenship (universal suffrage). The VDem Electoral Democracy index measures these features using the elected executive index
+(v2x_accex, based on 12 indicators), the clean elections index (v2xel_frefair, based on 8 indicators),
+the freedom of expression index (v2x_freexp_thick, based on 9 indicators, including 3 for
+alternative sources of information), the freedom of association index (v2x_frassoc_thick, based on
+6 indicators), and the suffrage indicator (v2x_suffr). All indices range from 0 to 1, and all except
+the one on elected executive (which is a derived construct) are based on point predictions from
+Bayesian factor analyses (BFA) that all support unidimensionality. For complete information
+about each index and the BFAs, we refer to the online appendix.
+
+
+The liberal component of democracy embodies the intrinsic value of protecting
+
+individual and minority rights against potential “tyranny of the majority” and state repression
+more generally. This is achieved through constitutionally protected civil liberties, strong rule of
+law, and effective checks and balances that limit the use of executive power. In terms of the VDem indicators, the liberal component is the mean of three BFAs tapping into 1) equality before
+the law and individual liberty (v2x_rol, based on 14 indicators), 2) judicial constraints on the
+executive (v2x_jucon, based on 5 indicators), and 3) legislative constraints on the executive
+(v2x_legcon, based on 4 indicators).
+
+
+The participatory component embodies the values of direct rule and active
+
+participation by citizens in all political processes; it emphasizes non-electoral forms of political
+
+5
+
+participation such as through civil society organizations and mechanisms of direct democracy.
+The V-Dem measure is based on the mean value of 1) a BFA tapping into the extent of popular
+participation in civil society organizations (v2x_cspart, based on 4 indicators), 2) a derived index
+tapping the extent to which citizens engage in means of direct popular voting, i.e., initiatives,
+referenda and plebiscites (v2xdd_dd, based on 11 indicators), and 3) a derived index of the extent
+to which there are local and/or regional elections to non-subordinate executive or legislative
+bodies (v2xel_locelec and v2x_regelec, based on 3 indicators each).
+
+
+The deliberative component enshrines the core value that political decisions in
+
+pursuit of the public good should be informed by respectful and reasonable dialogue at all levels
+rather than by emotional appeals, solidary attachments, parochial interests, or coercion. The VDem measure is a BFA attempting to measure the extent to which political elites give public
+justifications for their positions on matters of public policy, justify their positions in terms of the
+public good, acknowledge and respect counter-arguments; and how wide the range of
+consultation is at elite levels (v2xdl_delib, based on 5 indicators).
+
+
+The egalitarian component, finally, encapsulates the ideal of power distributed
+
+equally among all citizens regardless of class, ethnicity, sexual orientation or other social groups.
+Assuming that material and immaterial inequalities inhibit the actual exercise of formal rights and
+liberties, a more equal distribution of resources, education, and health across various groups
+should also enhance political equality. Reflecting this, the V-Dem measure is a BFA based on
+indicators of both equal power distribution and equal resource distribution (v2x_egal, based on 8
+indicators).
+One could question whether it is valuable to move beyond a very minimalist understanding of
+democracy. Dahl (1989: 2) has noted that “a term that means anything means nothing. And so it
+has become with ‘democracy’, which nowadays is not so much a term of restricted and specific
+meaning as a vague endorsement of a popular idea.” Moreover, it has been argued that the
+integration of potential causes and consequences of (minimalist) democracy into the very concept
+of democracy should be avoided because it would solve interesting empirical questions by
+definitional fiat (Przeworski et al. 2000: 33; Cheibub et al. 2010: 73). Relatedly, a distinction
+between features reflecting the access to power (referring to the political regime) and the exercise
+of power (referring to the state), respectively has been suggested (Mazzuca 2010).
+On the one hand, we think that although there are limits to what attributes can
+meaningfully be associated with democracy, there are good reasons to include features that go
+beyond minimally contested elections. Let us take freedom of expression as an example. Even
+
+6
+
+though freedom of expression is clearly related to the exercise of power, it is also relevant for the
+access to power as it underpins meaningful contestation, as emphasized by Dahl (1989), among
+others. Similar arguments can be – and have been – made with regard to other attributes. If we
+take rule by the people as the basic meaning of democracy, it seems that any plausible definition
+of democracy needs to embody political equality and political freedom (Munck 2015). But it is
+not cut in stone how to specify and weigh these core values; accordingly, there is some leeway for
+(well-justified) maximalist conceptions and measures of democracy.
+On the other hand, we find it legitimate and sometimes even preferable to work with
+minimalist definitions and measures of democracy. If one is interested in the causal relationship
+between democracy and, say, civil liberties (e.g., Møller and Skaaning 2013), equality (e.g., Boix
+2003), or public goods (e.g., Bueno de Mesquita et al. 2003), one should carefully distinguish
+these features from each other in conceptualization and measurement. However, nothing is
+hindering scholars and others in employing the subcomponents and indicators provided by the
+V-Dem dataset to create more minimalist measures of democracy. Alternatively, one can always
+choose to disentangle the empirical relationship between various subsets of the disaggregate
+indicators (with or without any explicit reference to an overall concept of democracy). In this
+way, relatively “thick” indices of democracy do not preclude the investigation of such
+relationships.
+Figure 1 compares the trajectories of five well-known countries on each of the major
+components so that readers can judge their face validity.4 Denmark almost always has the highest
+score among these five countries on all components. The only exceptions occurred due to
+German occupation during World War II, when the Electoral Democracy Index and the Liberal
+Component Index briefly fell below the scores of South Africa and Egypt, respectively.
+Denmark’s deliberative, participatory, and egalitarian components were relatively unaffected
+during this occupation.
+[Figure 1 about here]
+It is also interesting to note that Denmark was much less of an electoral democracy before
+the suffrage expanded in 1915—a pattern our data show during and especially right after the First
+World War in many other Western countries. Russia/USSR follows a similar pattern on four of
+the indices: very low scores before the breakup of the Soviet Union, then improvement under
+Gorbachev and Yeltsin, ending in deterioration under Putin. The egalitarian component is very
+
+7
+
+different: high degrees of egalitarianism after the Russian Revolution (reaching Danish levels in
+the 1960s), and then a partial reversal beginning in 1991.
+V-Dem components place South Korea at authoritarian levels both during Japanese
+occupation 1910-1945 and under a series of postwar presidents. However, four of the five
+components improve dramatically from 1988 to 2000 and remain at relatively high levels of
+electoral democracy, liberalism, and deliberation. (The participatory component is low for most
+countries. The exceptions are those that frequently employ direct democracy mechanisms, such
+as Switzerland and Uruguay). Its egalitarian component began a longer and more gradual
+improvement immediately after World War II. South Africa is rated as medium-low on electoral
+democracy, liberalism, deliberation, and participation for most of its history, but near the bottom
+of the scale on the egalitarian component. All these changed dramatically with the end of the
+Apartheid regime in 1994, although some deficiencies in political equality and electoral
+democracy persist.
+Egypt shows some interesting differences across these indices. Before the 1950s during
+the parliamentary monarchy of King Farouk, it scored very low on electoral democracy and the
+participatory and egalitarian components, but at intermediate levels on the liberal and deliberative
+components. After the Revolution of 1952 and especially at the beginning of the Nasser
+government, we see dips in electoral democracy and liberalism but not in deliberation. The
+egalitarian component actually improves dramatically during the Nasser government, only to fall
+during the Sadat and Mubarak governments, while the other components are unchanged. The last
+two years (2011-2012), in the wake of the Arab Spring, register notable surges in all components
+in Egypt, although the 2013-14 data (not shown) chart an immediate plunge afterwards.
+
+Aggregating components into high level indices
+In our construction of “full” democracy indices that reflect the varying schools of thought, the
+first step is to focus on electoral democracy. In the V-Dem conceptual scheme, the electoral
+component is fundamental – without it, we cannot call a regime “democratic” in any meaningful
+sense. At the same time, we recognize that, according to some principles of democracy, electoral
+democracy is insufficient, and also that countries can have “democratic qualities” without being
+electoral democracies.
+The formulas we use to construct high-level indices (HLIs) such as the Electoral
+Democracy Index reflect both a family resemblance logic and the classical or Sartorian logic of
+necessary conditions (Collier and Mahon 1993; Goertz 2006; Sartori 1970). Sartori held that every
+defining attribute is necessary for the concept. This logic requires multiplying the attributes so
+
+8
+
+that each of them affects the index only to the degree that the others are present. Family
+resemblance definitions allow substitutability: A high value on one attribute can compensate for a
+low value on another. This logic corresponds to an additive aggregation formula. There are sound
+justifications for treating all these attributes as necessary or mutually reinforcing. For example, if
+opposition candidates are not allowed to run for election, or elections are fraudulent, it does not
+matter much for the level of electoral democracy that all adults have voting rights. But there are
+also good reasons to regard these attributes as substitutable as well. In countries with restricted
+suffrage, the situation is less undemocratic if the disenfranchised are still free to participate in
+associations, to strike and protest, and to access independent media (Switzerland before 1971)
+than if they lack these opportunities (Italy under Mussolini). Even where the executive is not
+elected, citizens can feel that they live in a fairly democratic environment as long as they are free
+to organize and express themselves (Liechtenstein before 2003).
+Because we believe both the necessary conditions and family resemblance logics are valid
+for concepts of democracy, our aggregation formulas include both; because we have no strong
+reason to prefer the additive terms to the multiplicative term, we give them equal weight. The
+Electoral Democracy index is therefore:
+Electoral Democracy (polyarchy) =
+.1*elected executive + .1*clean elections + .1*freedom of expression + .1*freedom of association
++ .1*suffrage + .5*elected executive * clean elections * freedom of expression * freedom of
+association * suffrage.
+The sum of the weights of the additive terms equals the weight of the interaction term. Each
+additive term has the same weight because there is no obvious, uncontested reason to prefer one
+over the others.5 At any rate, because most of the variables are strongly correlated, different
+aggregation formulas yield very similar index values. The official formula presented here
+correlates at 0.94 to 0.99 with a purely multiplicative formula, a purely additive formula, one that
+weights the additive terms twice as much as the multiplicative term, one that weights the
+multiplicative term twice as much as the additive terms, and one that weights suffrage six times as
+much as the other additive terms. The main difference across these formulas is in their mean
+values, with some being closer to 1, and others (the more multiplicative formulas) being closer to
+0.
+The Electoral Democracy Index also serves as the foundation for the other four indices.
+There can be no democracy without elections, but following the canon in each tradition that
+
+9
+
+argues that electoral democracy is insufficient, there is more to democracy than just elections. We
+therefore combine the scores for our Electoral Democracy (polyarchy) Index with the scores for
+the components measuring deliberation, equality, participation, and liberal constitutionalism,
+respectively. This is not an easy task. Imagine two components, P=Polyarchy and HPC=High
+Principle Component (liberal, egalitarian, participatory, or deliberative),6 that we want to
+aggregate into a more general high-level index, called an HLI (Deliberative Democracy Index,
+Egalitarian Democracy Index, and so on). For convenience, both P and HPC are scaled to a
+continuous 0-1 interval. Based on extensive deliberations among the authors and other members
+of the V-Dem research group, we tentatively arrived at the following aggregation formula:
+HLI = .25*P1.6 + .25*HPC + .5*P1.6*HPC
+The underlying rationale for this formula for all four HLIs is the same as that for the Electoral
+Democracy Index: equal weighting of the additive terms and the multiplicative term in order to
+respect both the Sartorian necessary conditions logic and a family resemblance logic. For example,
+the degree of deliberation still matters for deliberative democracy even when there is no electoral
+democracy, and electoral democracy still matters even when there is no deliberation; but the
+highest level of deliberative democracy can be attained only when there is a high level of both
+electoral democracy and deliberation.
+The more a country approximates Polyarchy, the more the combined HLI score for that
+country should reflect the unique component. This perspective is a continuous version of
+theoretical arguments presented in the literature that polyarchy or electoral democracy conditions
+should be satisfied to a reasonable extent before the other democracy component contributes
+much to the high-level index values. At the same time, it reflects the view in the literature that
+when a certain level of polyarchy is reached, what matters in terms of, say, participatory
+democracy is how much of the participatory property of democracy the country has. This
+argument also resembles a widespread perspective in the quality of democracy literature
+emphasizing that fulfillment of some baseline democracy criteria is needed before it makes sense
+to assess the quality of democracy (for an overview, see Munck 2016). The question then
+becomes at what rate this influence should increase. We arrived at an exponent of 1.6 by defining
+an anchor point: When a country has a polyarchy score of .5 (in practice, this is a threshold on
+the Electoral Democracy Index beyond which countries tend to be considered electoral
+democracies in a minimal sense) and HPC is at its maximum (1), the high level index score
+should be set at .5.7
+
+10
+
+Collectively, these thick versions of the five concepts capture significant “varieties of
+democracy.” Taken together, they offer a fairly comprehensive accounting of the concept of
+democracy.
+
+Descriptive patterns
+Figures 2-5 are three-dimensional scatter plots showing the relationships between each HLI, the
+Electoral Democracy Index, and the corresponding High Principle Component in 2012. Selected
+well-known countries in all ranges of values are labeled. Each graph is rotated differently to
+enhance the visibility of the spikes for the selected countries.
+[Figures 2-5 about here]
+Although countries that are conventionally considered democratic, such as Britain, France,
+Switzerland, and the United States, are found near the top of each figure, and highly
+undemocratic countries such as Saudi Arabia, North Korea, and Eritrea are found near the
+bottom, there are differences. First, although cross-index comparisons should be made with
+caution due to different scaling of the endpoints in the HPCs, countries are more dispersed on
+the egalitarian component than on the other components. This makes it possible for Cuba to get
+a very high score on the egalitarian component but a low score on electoral democracy, and
+therefore a rather low score on egalitarian democracy. In the high corner of the same figure, the
+United Kingdom, France, and Switzerland score higher than the United States on egalitarian
+democracy, while the United States is near the top on liberal and deliberative democracy.
+Switzerland and Uruguay have the highest scores on participatory democracy due to their
+generous provisions for direct democracy mechanisms. On the deliberative democracy plot,
+China has an electoral democracy score close to those of North Korea and Turkmenistan, but its
+deliberative democracy score is noticeably higher because North Korea and Turkmenistan had
+far more autocratic leaders in 2012. Many other comparisons could be made, but these help
+establish the validity of these indices.
+
+Conclusion
+In recent decades we have witnessed an increased interest from academics, NGOs, and
+politicians in the measurement of conceptions of democracy that go beyond electoral aspects.
+However, country-specific assessments have hardly been followed by the development of large
+cross-national datasets aimed at capturing these non-electoral aspects. In this short article, we
+
+11
+
+have demonstrated that the V-Dem dataset provides a large number of relevant indicators,
+covering most polities of the world from 1900 and onwards, that are relevant for the
+measurement of different principles of democracy. Furthermore, we have suggested aggregation
+schemes for five different principles of democracy. Finally, we have shown that the resulting
+scores can be used to capture similarities and differences in democratic quality across space and
+time, as measured by the high level indices for liberal democracy, deliberative democracy,
+egalitarian democracy, and participatory democracy, respectively.
+The graphs reveal interesting patterns, but for many purposes, it will make more sense for
+scholars and practitioners to use the more nuanced disaggregated data made available by V-Dem.
+Nuances get lost when many indicators are combined into sub-components, components, and
+high level indices. Moreover, many aggregation rules are possible; we do not claim that the ones
+presented here are the best for every application, although in our experience most aggregation
+rules yield high correlated scores with these data. We are ready to enter open-minded discussions
+about these issues.
+
+Notes
+1 Besides an indicator on executive constraints, the well-known Polity scores have a rather narrow electoral focus
+
+although civil liberties are explicitly mentioned in the conception of democracy underlying the dataset (Marshall et al.
+2014: 18). The Freedom in the World survey by Freedom House (2012) covers both electoral rights and liberal
+freedoms but it is not based on an explicit definition of democracy. Its political rights and civil liberties indices are
+basically constructed to measure “the opportunity to act spontaneously in a variety of fields outside the control of
+the government and other centers of potential domination”.
+2 A listing of all of the components, subcomponents, and indicators included in each of the democracy indices is
+
+available in the online appendix to this article. For details on the more than 400 indicators supplied by V-Dem, see
+the V-Dem Codebook v4 available at https://v-dem.net.
+3 The theoretical background for the different properties associated with democracy is outlined by Coppedge et al.
+
+(2011; see also Cunningham 2002; Held 2006).
+4 This article is based on Version 4 of the V-Dem dataset.
+5 One could argue that the suffrage deserves greater weight because it lies on a different dimension than the others
+
+and is the key component of one of Dahl’s two dimensions of polyarchy (Dahl 1971; Coppedge et al. 2008).
+However, our formula allows a restricted suffrage to lower the Electoral Democracy Index considerably because it
+discounts all the other variables in the multiplicative term.
+6 The HPCs are indices based on the aggregation of a large number of indicators (liberal = 23, egalitarian = 8,
+
+participatory = 21, deliberative = 5).
+7 Define the power parameter as p. Setting Polyarchy=.5, HPC=1, and HLI=.5, and solving for
+
+HLI=.25*Polyarchy^p + .25*HPC + .5*Polyarchy^p*HPC, p=log(base 0.5) of .25/.75 ≈ 1.6.
+
+References
+12
+
+Bertelsmann Foundation (2014) Transformation Index BTI 2014. Gütersloh: Verlag Bertelssmann
+Stiftung.
+Boix, Carles (2003) Democracy and Redistribution. New York: Cambridge University Press.
+Bueno de Mesquita, Bruce, Alastair Smith, Randolpf Siverson and James Morrow (2003) The Logic
+of Political Survival. New York: MIT Press.
+Bühlmann, Marc, Wolfgang Merkel, Lisa Müller and Bernhard Wessels (2012) The Democracy
+Barometer: A New Instrument to Measure the Quality of Democracy and its Potential for
+Comparative Research. European Political Science 11(4): 519–536.
+Cheibub, Jóse, Jennifer Gandhi and James Vreeland (2010) Democracy and Dictatorship
+Revisited. Public Choice 143(1/2): 67-101.
+Collier, David and James Mahon (1993) Conceptual “Stretching” Revisited: Adapting Categories
+in Comparative Analysis. American Political Science Review 87(4): 845-855.
+Coppedge, Alvarez, and Maldonado (2008) Two Persistent Dimensions of Democracy:
+Contestation and Inclusiveness. Journal of Politics 70(3): 632-647.
+Coppedge, Michael and John Gerring with David Altman, Michael Bernhard, Steven Fish, Allen
+Hicken, Matthew Kroenig, Staffan I. Lindberg, Kelly McMann, Pamela Paxton, Holly
+Semetko, Svend-Erik Skaaning, Jeffrey Staton and Jan Teorell (2011) Defining and
+Measuring Democracy: A New Approach. Perspectives on Politics 9(2): 247-267.
+Coppedge, Michael, John Gerring, Staffan I. Lindberg, Svend-Erik Skaaning and Jan Teorell
+(2015a) Varieties of Democracy: Comparisons and Contrasts with Other Measurement Projects.
+Varieties of Democracy (V-Dem) Project.
+Coppedge, Michael, John Gerring, Staffan I. Lindberg, Jan Teorell, David Altman, Michael
+Bernhard, Steven Fish, Adam Glynn, Allen Hicken, Carl Henrik Knutsen, Kelly McMann,
+Daniel Pemstein, Megan Reif, Svend-Erik Skaaning, Jeffrey Staton, Eitan Tzelgov, Yi-ting
+Wang and Brigitte Zimmerman (2015b) Varieties of Democracy: Methodology v4. Varieties of
+Democracy (V-Dem) Project.
+Cunningham, Frank (2002) Theories of Democracy: A Critical Introduction. London: Routledge.
+Dahl, Robert (1971). Polyarchy: Participation and Opposition. New Haven: Yale University Press.
+Dahl, Robert (1989) Democracy and Its Critics. New Haven: Yale University Press.
+Dahl, Robert (1998) On Democracy. New Haven: Yale University Press.
+Freedom House (2012) Freedom in the World Methodology.
+https://freedomhouse.org/report/freedom-world-2012/methodology
+Goertz, Gary (2006). Social Science Concepts. Princeton: Princeton University Press.
+Held, David (2006) Models of Democracy. Cambridge: Polity.
+
+13
+
+Jäckle, Sebastian, Uwe Wagshal and Rafael Bauschke (2012) Das Demokratiebarometer: Basically
+Theory Driven? Zeitschrift für vergleichende Politikwissenschaft 6(1): 99-125.
+Lindberg, Staffan I., Michael Coppedge, John Gerring and Jan Teorell with Daniel Pemstein,
+Eitan Tzelgov, Yi-ting Wang, Adam Glynn, David Altman, Michael Bernhard, Steven Fish,
+Allen Hicken, Matthew Kroenig, Kelly McMann, Pamela Paxton, Megan Reif, Svend-Erik
+Skaaning and Jeffrey Staton (2014) A New Approach to Measuring Democracy. Journal of
+Democracy 25(3): 159-169.
+Marshall, Monty, Ted Gurr and Keith Jaggers (2014) Polity IV Project.
+http://www.systemicpeace.org/inscr/p4manualv2013.pdf
+Mazzuca, Sebastian (2010) Access to Power versus Exercise of Power: Reconceptualizing the
+Quality of Democracy in Latin America. Studies in Comparative International Development 45(3):
+334-357.
+Møller, Jørgen and Svend-Erik Skaaning (2013) Autocracies, Democracies, and the Violation of
+Civil Liberties. Democratization 20(1): 82-106.
+Moon, Bruce E., Jennifer H. Birdsall, Sylvia Ciesluk, Lauren M. Garlett, Joshua J. Hermias,
+Elizabeth Mendenhall, Patrick D. Schmid and Wai Hong Wong (2006) Voting Counts:
+Participation in the Measurement of Democracy. Studies in Comparative International
+Development 41(2): 3-32.
+Morlino, Leonardo (2011) Changes for Democracy. Actors, Structures, Processes. Oxford: Oxford
+University Press.
+Munck, Gerardo (2009) Measuring Democracy: A Bridge between Scholarship and Politics. Baltimore:
+John Hopkins University Press.
+Munck, Gerardo (2016) What is Democracy? A Reconceptualization of the Quality of
+Democracy. Democratization 23(1): 1-26.
+Pemstein, Daniel, Eitan Tzelgov and Yi-ting Wang (2015) Evaluating and Improving Item
+Response Theory Models for Cross-National Expert Surveys. Working Paper 2015:1. The
+Varieties of Democracy Institute.
+Przeworski, Adam, Michael Alvarez, José Cheibub and Fernando Limongi (2000) Democracy and
+Development: Political Institutions and Well-Being in the World, 1950-1990. New York: Cambridge
+University Press.
+Ringen, Stein (2007) What Democracy Is For: On Freedom and Moral Government. Princeton: Princeton
+University Press.
+Sartori, Giovanni (1970) Concept Misformation in Comparative Politics. American Political Science
+Review 64: 1033-53.
+
+14
+
+Steiner, Jürg, André Bächtiger, Markus Spörndli and Marco Steenbergen (2005) Deliberative Politics
+in Action: Analyzing Parliamentary Discourse. Cambridge: Cambridge University Press.
+
+15
+
+Figure 1
+
+16
+
+Figure 2
+
+17
+
+Figure 3
+
+18
+
+Figure 4
+
+19
+
+Figure 5
+
+20
+
+

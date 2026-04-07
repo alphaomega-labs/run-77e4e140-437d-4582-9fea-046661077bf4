@@ -1,0 +1,1883 @@
+{
+  "source_count": 45,
+  "generated_from": "knowledge/refs.jsonl",
+  "records": [
+    {
+      "id": "S001",
+      "title": "Quantifying the Influence of Climate on Human Conflict",
+      "url": "https://doi.org/10.1126/science.1235367",
+      "source_type": "paper",
+      "citation": "Solomon M. Hsiang; Marshall Burke; Edward Miguel (2013). Quantifying the Influence of Climate on Human Conflict. Science. https://doi.org/10.1126/science.1235367",
+      "venue": "Science",
+      "year": 2013,
+      "authors": [
+        "Solomon M. Hsiang",
+        "Marshall Burke",
+        "Edward Miguel"
+      ],
+      "summary": "Meta-analysis links climatic anomalies to higher rates of intergroup conflict and interpersonal violence across temporal and spatial scales; effect magnitudes vary by outcome and context.",
+      "assumptions": [
+        "Climate shocks are measured exogenously relative to local conflict dynamics.",
+        "Specification choices and study designs are sufficiently comparable for meta-analytic synthesis."
+      ],
+      "contributions": [
+        "Provides a quantitative synthesis of many climate-conflict studies.",
+        "Separates estimated effects for interpersonal versus intergroup violence."
+      ],
+      "claims": [
+        "A one-standard-deviation shift in climate can increase conflict risk in multiple settings."
+      ],
+      "conclusions": [
+        "A one-standard-deviation shift in climate can increase conflict risk in multiple settings."
+      ],
+      "limitations": [
+        "Heterogeneity across studies in design, covariates, and outcomes can affect pooled estimates."
+      ],
+      "future_work": [
+        "Improve identification with harmonized microdata and pre-registered causal designs."
+      ],
+      "key_equations": [
+        "y_it = alpha + beta * ClimateAnomaly_it + gamma_i + delta_t + epsilon_it"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "A one-standard-deviation shift in climate can increase conflict risk in multiple settings."
+        },
+        {
+          "atom_type": "equation",
+          "content": "y_it = alpha + beta * ClimateAnomaly_it + gamma_i + delta_t + epsilon_it"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Climate shocks are measured exogenously relative to local conflict dynamics."
+        }
+      ]
+    },
+    {
+      "id": "S002",
+      "title": "Climate and Conflict",
+      "url": "https://doi.org/10.1146/annurev-economics-080614-115430",
+      "source_type": "paper",
+      "citation": "Marshall Burke; Solomon M. Hsiang; Edward Miguel (2015). Climate and Conflict. Annual Review of Economics. https://doi.org/10.1146/annurev-economics-080614-115430",
+      "venue": "Annual Review of Economics",
+      "year": 2015,
+      "authors": [
+        "Marshall Burke",
+        "Solomon M. Hsiang",
+        "Edward Miguel"
+      ],
+      "summary": "Economics-focused review of causal evidence on climate variation and conflict, emphasizing identification, channels, and adaptation limits.",
+      "assumptions": [
+        "Weather and climate variation can serve as plausibly exogenous shocks under strong controls."
+      ],
+      "contributions": [
+        "Synthesizes econometric evidence and policy implications for climate-conflict risks."
+      ],
+      "claims": [
+        "Conflict responses to climate shocks are context-dependent and mediated by institutions and income structures."
+      ],
+      "conclusions": [
+        "Conflict responses to climate shocks are context-dependent and mediated by institutions and income structures."
+      ],
+      "limitations": [
+        "Many studies face limited external validity and outcome measurement error."
+      ],
+      "future_work": [
+        "Test adaptation mechanisms and nonlinear thresholds with richer panel data."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Conflict responses to climate shocks are context-dependent and mediated by institutions and income structures."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Weather and climate variation can serve as plausibly exogenous shocks under strong controls."
+        }
+      ]
+    },
+    {
+      "id": "S003",
+      "title": "Civil conflicts are associated with the global climate",
+      "url": "https://doi.org/10.1038/nature10311",
+      "source_type": "paper",
+      "citation": "Solomon M. Hsiang; Kyle C. Meng; Mark A. Cane (2011). Civil conflicts are associated with the global climate. Nature. https://doi.org/10.1038/nature10311",
+      "venue": "Nature",
+      "year": 2011,
+      "authors": [
+        "Solomon M. Hsiang",
+        "Kyle C. Meng",
+        "Mark A. Cane"
+      ],
+      "summary": "Finds that El Nino conditions are associated with elevated civil-conflict risk in tropical countries relative to La Nina periods.",
+      "assumptions": [
+        "ENSO phase is exogenous to country-level conflict processes.",
+        "Teleconnection effects are measured consistently across sampled countries."
+      ],
+      "contributions": [
+        "Introduces a global-climate teleconnection design for civil-conflict analysis."
+      ],
+      "claims": [
+        "Conflict incidence in teleconnected regions differs systematically across ENSO states."
+      ],
+      "conclusions": [
+        "Conflict incidence in teleconnected regions differs systematically across ENSO states."
+      ],
+      "limitations": [
+        "Mechanisms are indirect and may vary with institutions and exposure pathways."
+      ],
+      "future_work": [
+        "Resolve channel heterogeneity using subnational data and mediators."
+      ],
+      "key_equations": [
+        "Pr(conflict_it=1) = f(ENSO_t, country FE, time trends, controls)"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Conflict incidence in teleconnected regions differs systematically across ENSO states."
+        },
+        {
+          "atom_type": "equation",
+          "content": "Pr(conflict_it=1) = f(ENSO_t, country FE, time trends, controls)"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "ENSO phase is exogenous to country-level conflict processes."
+        }
+      ]
+    },
+    {
+      "id": "S004",
+      "title": "Temperature Shocks and Economic Growth: Evidence from the Last Half Century",
+      "url": "https://doi.org/10.1257/mac.4.3.66",
+      "source_type": "paper",
+      "citation": "Melissa Dell; Benjamin F Jones; Benjamin A Olken (2012). Temperature Shocks and Economic Growth: Evidence from the Last Half Century. American Economic Journal: Macroeconomics. https://doi.org/10.1257/mac.4.3.66",
+      "venue": "American Economic Journal: Macroeconomics",
+      "year": 2012,
+      "authors": [
+        "Melissa Dell",
+        "Benjamin F Jones",
+        "Benjamin A Olken"
+      ],
+      "summary": "Panel evidence shows temperature shocks reduce economic growth in poorer countries, a key confounding pathway for climate-conflict studies.",
+      "assumptions": [
+        "Short-run weather shocks are exogenous conditional on fixed effects and controls."
+      ],
+      "contributions": [
+        "Documents differential macroeconomic temperature sensitivity by income level."
+      ],
+      "claims": [
+        "Higher temperatures materially lower growth in low-income countries."
+      ],
+      "conclusions": [
+        "Higher temperatures materially lower growth in low-income countries."
+      ],
+      "limitations": [
+        "Country-level aggregation may mask local adaptation and sectoral variation."
+      ],
+      "future_work": [
+        "Integrate adaptation and sector channels in dynamic panel frameworks."
+      ],
+      "key_equations": [
+        "g_it = alpha_i + lambda_t + beta*T_it + theta*P_it + epsilon_it"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Higher temperatures materially lower growth in low-income countries."
+        },
+        {
+          "atom_type": "equation",
+          "content": "g_it = alpha_i + lambda_t + beta*T_it + theta*P_it + epsilon_it"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Short-run weather shocks are exogenous conditional on fixed effects and controls."
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "title": "Climate as a risk factor for armed conflict",
+      "url": "https://doi.org/10.1038/s41586-019-1300-6",
+      "source_type": "paper",
+      "citation": "Katharine J. Mach; Caroline M. Kraan; W. Neil Adger; Halvard Buhaug; Marshall Burke; James D. Fearon; Christopher B. Field; Cullen S. Hendrix; Jean-Francois Maystadt; John O\u2019Loughlin; Philip Roessler; J\u00fcrgen Scheffran; Kenneth A. Schultz; N...",
+      "venue": "Nature",
+      "year": 2019,
+      "authors": [
+        "Katharine J. Mach",
+        "Caroline M. Kraan",
+        "W. Neil Adger",
+        "Halvard Buhaug",
+        "Marshall Burke",
+        "James D. Fearon"
+      ],
+      "summary": "Structured expert assessment concludes climate is a statistically supported risk factor for organized armed conflict, but secondary to socioeconomic and political drivers.",
+      "assumptions": [
+        "Expert elicitation can aggregate heterogeneous empirical evidence into calibrated judgments."
+      ],
+      "contributions": [
+        "Provides calibrated confidence judgments and driver-ranking for climate-conflict risk."
+      ],
+      "claims": [
+        "Climate effects are detectable but substantially smaller than governance and development factors."
+      ],
+      "conclusions": [
+        "Climate effects are detectable but substantially smaller than governance and development factors."
+      ],
+      "limitations": [
+        "Expert-based synthesis inherits uncertainty from underlying literature and framing choices."
+      ],
+      "future_work": [
+        "Improve forecast skill by jointly modeling climate and political-economy drivers."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Climate effects are detectable but substantially smaller than governance and development factors."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Expert elicitation can aggregate heterogeneous empirical evidence into calibrated judgments."
+        }
+      ]
+    },
+    {
+      "id": "S006",
+      "title": "Armed-conflict risks enhanced by climate-related disasters in ethnically fractionalized countries",
+      "url": "https://doi.org/10.1073/pnas.1601611113",
+      "source_type": "paper",
+      "citation": "Carl-Friedrich Schleussner; Jonathan F. Donges; Reik V. Donner; Hans Joachim Schellnhuber (2016). Armed-conflict risks enhanced by climate-related disasters in ethnically fractionalized countries. Proceedings of the National Academy of Scie...",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2016,
+      "authors": [
+        "Carl-Friedrich Schleussner",
+        "Jonathan F. Donges",
+        "Reik V. Donner",
+        "Hans Joachim Schellnhuber"
+      ],
+      "summary": "Shows climate-related disasters increase armed-conflict risk more strongly where ethnic fractionalization is high.",
+      "assumptions": [
+        "Disaster timing/intensity is conditionally exogenous at analyzed scales."
+      ],
+      "contributions": [
+        "Identifies interaction effects between environmental shocks and social fragmentation."
+      ],
+      "claims": [
+        "Disaster-conflict associations are amplified in ethnically fractionalized settings."
+      ],
+      "conclusions": [
+        "Disaster-conflict associations are amplified in ethnically fractionalized settings."
+      ],
+      "limitations": [
+        "Potential sensitivity to disaster coding and conflict measurement choices."
+      ],
+      "future_work": [
+        "Test mechanisms via displacement, livelihoods, and local governance channels."
+      ],
+      "key_equations": [
+        "conflict_it = alpha_i + delta_t + beta*disaster_it + phi*fractionalization_i + psi*(disaster_it*fractionalization_i) + epsilon_it"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Disaster-conflict associations are amplified in ethnically fractionalized settings."
+        },
+        {
+          "atom_type": "equation",
+          "content": "conflict_it = alpha_i + delta_t + beta*disaster_it + phi*fractionalization_i + psi*(disaster_it*fractionalization_i) + epsilon_it"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Disaster timing/intensity is conditionally exogenous at analyzed scales."
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "title": "Climate, conflict, and social stability: what does the evidence say?",
+      "url": "https://doi.org/10.1007/s10584-013-0868-3",
+      "source_type": "paper",
+      "citation": "Solomon M. Hsiang; Marshall Burke (2013). Climate, conflict, and social stability: what does the evidence say?. Climatic Change. https://doi.org/10.1007/s10584-013-0868-3",
+      "venue": "Climatic Change",
+      "year": 2013,
+      "authors": [
+        "Solomon M. Hsiang",
+        "Marshall Burke"
+      ],
+      "summary": "Are violent conflict and socio-political stability associated with changes in climatological variables? We examine 50 rigorous quantitative studies on this question and find consistent support for a causal association between climatological changes and various conflict outcomes, at spatial scales ranging from individua...",
+      "conclusions": [
+        "Are violent conflict and socio-political stability associated with changes in climatological variables? We examine 50 rigorous quantitative studies on this question and find consistent support for a causal association between climatological changes and various conflict outcomes, at spatial scales ranging from individua..."
+      ]
+    },
+    {
+      "id": "S008",
+      "title": "Predicting local violence",
+      "url": "https://doi.org/10.1177/0022343316684009",
+      "source_type": "paper",
+      "citation": "Robert A Blair; Christopher Blattman; Alexandra Hartman (2017). Predicting local violence. Journal of Peace Research. https://doi.org/10.1177/0022343316684009",
+      "venue": "Journal of Peace Research",
+      "year": 2017,
+      "authors": [
+        "Robert A Blair",
+        "Christopher Blattman",
+        "Alexandra Hartman"
+      ],
+      "summary": "Abstract Riots, murders, lynchings, and other forms of local violence are costly to security forces and society at large",
+      "claims": [
+        "Abstract Riots, murders, lynchings, and other forms of local violence are costly to security forces and society at large."
+      ],
+      "conclusions": [
+        "Abstract Riots, murders, lynchings, and other forms of local violence are costly to security forces and society at large."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract Riots, murders, lynchings, and other forms of local violence are costly to security forces and society at large."
+        }
+      ]
+    },
+    {
+      "id": "S009",
+      "title": "ViEWS: A political violence early-warning system",
+      "url": "https://doi.org/10.1177/0022343319823860",
+      "source_type": "paper",
+      "citation": "H\u00e5vard Hegre; Marie Allansson; Matthias Basedau; Michael Colaresi; Mihai Croicu; Hanne Fjelde; Frederick Hoyles; Lisa Hultman; Stina H\u00f6gbladh; Remco Jansen; Naima Mouhleb; Sayyed Auwn Muhammad; Desir\u00e9e Nilsson; H\u00e5vard Mokleiv Nyg\u00e5rd; Gudlau...",
+      "venue": "Journal of Peace Research",
+      "year": 2019,
+      "authors": [
+        "H\u00e5vard Hegre",
+        "Marie Allansson",
+        "Matthias Basedau",
+        "Michael Colaresi",
+        "Mihai Croicu",
+        "Hanne Fjelde"
+      ],
+      "summary": "Abstract This article presents ViEWS \u2013 a political violence early-warning system that seeks to be maximally transparent, publicly available, and have uniform coverage, and sketches the methodological innovations required to achieve these objectives",
+      "claims": [
+        "Abstract This article presents ViEWS \u2013 a political violence early-warning system that seeks to be maximally transparent, publicly available, and have uniform coverage, and sketches the methodological innovations required to achieve these objectives."
+      ],
+      "conclusions": [
+        "Abstract This article presents ViEWS \u2013 a political violence early-warning system that seeks to be maximally transparent, publicly available, and have uniform coverage, and sketches the methodological innovations required to achieve these objectives."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract This article presents ViEWS \u2013 a political violence early-warning system that seeks to be maximally transparent, publicly available, and have uniform coverage, and sketches the methodological innovations required..."
+        }
+      ]
+    },
+    {
+      "id": "S010",
+      "title": "A review and comparison of conflict early warning systems",
+      "url": "https://doi.org/10.1016/j.ijforecast.2023.01.001",
+      "source_type": "paper",
+      "citation": "Espen Geelmuyden R\u00f8d; Tim G\u00e5sste; H\u00e5vard Hegre (2024). A review and comparison of conflict early warning systems. International Journal of Forecasting. https://doi.org/10.1016/j.ijforecast.2023.01.001",
+      "venue": "International Journal of Forecasting",
+      "year": 2024,
+      "authors": [
+        "Espen Geelmuyden R\u00f8d",
+        "Tim G\u00e5sste",
+        "H\u00e5vard Hegre"
+      ],
+      "summary": "Systematic review comparing conflict early warning systems, their indicators, model classes, and operational use-cases.",
+      "assumptions": [
+        "Forecast evaluation must distinguish calibration, discrimination, and policy relevance."
+      ],
+      "contributions": [
+        "Maps CEWS design space and identifies evidence gaps in validation and deployment."
+      ],
+      "claims": [
+        "Many systems under-report uncertainty and decision-theoretic evaluation."
+      ],
+      "conclusions": [
+        "Many systems under-report uncertainty and decision-theoretic evaluation."
+      ],
+      "limitations": [
+        "Comparability is limited by heterogeneous horizons and target definitions."
+      ],
+      "future_work": [
+        "Standardize forecast reporting and prospective validation protocols."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Many systems under-report uncertainty and decision-theoretic evaluation."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Forecast evaluation must distinguish calibration, discrimination, and policy relevance."
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "title": "Conflict forecasting using remote sensing data: An application to the Syrian civil war",
+      "url": "https://doi.org/10.1016/j.ijforecast.2023.04.001",
+      "source_type": "paper",
+      "citation": "Daniel Racek; Paul W. Thurner; Brittany I. Davidson; Xiao Xiang Zhu; G\u00f6ran Kauermann (2024). Conflict forecasting using remote sensing data: An application to the Syrian civil war. International Journal of Forecasting. https://doi.org/10.10...",
+      "venue": "International Journal of Forecasting",
+      "year": 2024,
+      "authors": [
+        "Daniel Racek",
+        "Paul W. Thurner",
+        "Brittany I. Davidson",
+        "Xiao Xiang Zhu",
+        "G\u00f6ran Kauermann"
+      ],
+      "summary": "Demonstrates conflict forecasting improvements for Syria using remote-sensing covariates and spatiotemporal models.",
+      "assumptions": [
+        "Remote-sensing proxies encode useful information on conflict-relevant conditions."
+      ],
+      "contributions": [
+        "Integrates Earth-observation features into conflict forecast modeling."
+      ],
+      "claims": [
+        "Remote-sensing features can improve predictive performance over baseline covariates in specific theaters."
+      ],
+      "conclusions": [
+        "Remote-sensing features can improve predictive performance over baseline covariates in specific theaters."
+      ],
+      "limitations": [
+        "Transferability across countries and conflict types is uncertain."
+      ],
+      "future_work": [
+        "Test cross-country generalization and causal interpretability of feature importance."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Remote-sensing features can improve predictive performance over baseline covariates in specific theaters."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Remote-sensing proxies encode useful information on conflict-relevant conditions."
+        }
+      ]
+    },
+    {
+      "id": "S012",
+      "title": "Beyond the forecast: knowledge gaps to anticipate disasters in armed conflict areas with high forced displacement",
+      "url": "https://doi.org/10.1088/1748-9326/ad2023",
+      "source_type": "paper",
+      "citation": "Catalina Jaime; Erin Coughlan de Perez; Maarten van Aalst; Evan Easton-Calabria (2024). Beyond the forecast: knowledge gaps to anticipate disasters in armed conflict areas with high forced displacement. Environmental Research Letters. https...",
+      "venue": "Environmental Research Letters",
+      "year": 2024,
+      "authors": [
+        "Catalina Jaime",
+        "Erin Coughlan de Perez",
+        "Maarten van Aalst",
+        "Evan Easton-Calabria"
+      ],
+      "summary": "Identifies knowledge gaps that constrain disaster anticipation in armed-conflict and displacement settings.",
+      "assumptions": [
+        "Forecast utility depends on data access, uncertainty communication, and conflict-context tailoring."
+      ],
+      "contributions": [
+        "Provides a gap framework for hazard anticipation in fragile contexts."
+      ],
+      "claims": [
+        "Operational anticipatory systems face systematic blind spots in conflict-affected regions."
+      ],
+      "conclusions": [
+        "Operational anticipatory systems face systematic blind spots in conflict-affected regions."
+      ],
+      "limitations": [
+        "Evidence base remains uneven across geographies and hazards."
+      ],
+      "future_work": [
+        "Co-produce context-specific forecast services with humanitarian actors."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Operational anticipatory systems face systematic blind spots in conflict-affected regions."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Forecast utility depends on data access, uncertainty communication, and conflict-context tailoring."
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "title": "Exploring the effects of climate change and government stability on internal conflicts: evidence from selected sub-Saharan African countries",
+      "url": "https://doi.org/10.1007/s11356-023-30574-w",
+      "source_type": "paper",
+      "citation": "Abdikafi Hassan Abdi; Abdinur Ali Mohamed; Mohamed Okash Sugow (2023). Exploring the effects of climate change and government stability on internal conflicts: evidence from selected sub-Saharan African countries. Environmental Science and P...",
+      "venue": "Environmental Science and Pollution Research",
+      "year": 2023,
+      "authors": [
+        "Abdikafi Hassan Abdi",
+        "Abdinur Ali Mohamed",
+        "Mohamed Okash Sugow"
+      ],
+      "summary": "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project.",
+      "claims": [
+        "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+      ],
+      "conclusions": [
+        "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+        }
+      ]
+    },
+    {
+      "id": "S014",
+      "title": "Modelling Conflict Dynamics: Evidence from Africa: What Do the Data Show via Spatiotemporal Global ACLED Dataset?",
+      "url": "https://doi.org/10.1007/s12061-023-09522-1",
+      "source_type": "paper",
+      "citation": "Habte Tadesse (2023). Modelling Conflict Dynamics: Evidence from Africa: What Do the Data Show via Spatiotemporal Global ACLED Dataset?. Applied Spatial Analysis and Policy. https://doi.org/10.1007/s12061-023-09522-1",
+      "venue": "Applied Spatial Analysis and Policy",
+      "year": 2023,
+      "authors": [
+        "Habte Tadesse"
+      ],
+      "summary": "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project.",
+      "claims": [
+        "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+      ],
+      "conclusions": [
+        "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+        }
+      ]
+    },
+    {
+      "id": "S015",
+      "title": "What was known: Weather forecast availability and communication in conflict-affected countries",
+      "url": "https://doi.org/10.1016/j.ijdrr.2022.103421",
+      "source_type": "paper",
+      "citation": "Catalina Jaime; Erin Coughlan de Perez; Maarten van Aalst; Emmanuel Raju; Alexandra Sheaffer (2022). What was known: Weather forecast availability and communication in conflict-affected countries. International Journal of Disaster Risk Redu...",
+      "venue": "International Journal of Disaster Risk Reduction",
+      "year": 2022,
+      "authors": [
+        "Catalina Jaime",
+        "Erin Coughlan de Perez",
+        "Maarten van Aalst",
+        "Emmanuel Raju",
+        "Alexandra Sheaffer"
+      ],
+      "summary": "Armed conflict increases people's vulnerability to climate extremes",
+      "claims": [
+        "Armed conflict increases people's vulnerability to climate extremes."
+      ],
+      "conclusions": [
+        "Armed conflict increases people's vulnerability to climate extremes."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Armed conflict increases people's vulnerability to climate extremes."
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "title": "Application of real time S2S forecasts over Eastern Africa in the co-production of climate services",
+      "url": "https://doi.org/10.1016/j.cliser.2022.100319",
+      "source_type": "paper",
+      "citation": "Masilin Gudoshava; Maureen Wanzala; Elisabeth Thompson; Jasper Mwesigwa; Hussen Seid Endris; Zewdu Segele; Linda Hirons; Oliver Kipkogei; Charity Mumbua; Wawira Njoka; Marta Baraibar; Felipe de Andrade; Steve Woolnough; Zachary Atheru; Gule...",
+      "venue": "Climate Services",
+      "year": 2022,
+      "authors": [
+        "Masilin Gudoshava",
+        "Maureen Wanzala",
+        "Elisabeth Thompson",
+        "Jasper Mwesigwa",
+        "Hussen Seid Endris",
+        "Zewdu Segele"
+      ],
+      "summary": "A significant proportion of the population in Sub-Saharan Africa are vulnerable to extreme climatic conditions, hence there is a high demand for climate information",
+      "claims": [
+        "A significant proportion of the population in Sub-Saharan Africa are vulnerable to extreme climatic conditions, hence there is a high demand for climate information."
+      ],
+      "conclusions": [
+        "A significant proportion of the population in Sub-Saharan Africa are vulnerable to extreme climatic conditions, hence there is a high demand for climate information."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "A significant proportion of the population in Sub-Saharan Africa are vulnerable to extreme climatic conditions, hence there is a high demand for climate information."
+        }
+      ]
+    },
+    {
+      "id": "S017",
+      "title": "Extreme Weather and Civil War: Does Drought Fuel Conflict in Somalia through Livestock Price Shocks?",
+      "url": "https://doi.org/10.1093/ajae/aau010",
+      "source_type": "paper",
+      "citation": "Jean-Fran\u00e7ois Maystadt; Olivier Ecker (2014). Extreme Weather and Civil War: Does Drought Fuel Conflict in Somalia through Livestock Price Shocks?. American Journal of Agricultural Economics. https://doi.org/10.1093/ajae/aau010",
+      "venue": "American Journal of Agricultural Economics",
+      "year": 2014,
+      "authors": [
+        "Jean-Fran\u00e7ois Maystadt",
+        "Olivier Ecker"
+      ],
+      "summary": "A growing body of evidence shows a causal relationship between extreme weather events and civil conflict incidence at the global level",
+      "claims": [
+        "A growing body of evidence shows a causal relationship between extreme weather events and civil conflict incidence at the global level."
+      ],
+      "conclusions": [
+        "A growing body of evidence shows a causal relationship between extreme weather events and civil conflict incidence at the global level."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "A growing body of evidence shows a causal relationship between extreme weather events and civil conflict incidence at the global level."
+        }
+      ]
+    },
+    {
+      "id": "S018",
+      "title": "Introducing ACLED: An Armed Conflict Location and Event Dataset",
+      "url": "https://doi.org/10.1177/0022343310378914",
+      "source_type": "paper",
+      "citation": "Clionadh Raleigh; Andrew Linke; H\u00e5vard Hegre; Joakim Karlsen (2010). Introducing ACLED: An Armed Conflict Location and Event Dataset. Journal of Peace Research. https://doi.org/10.1177/0022343310378914",
+      "venue": "Journal of Peace Research",
+      "year": 2010,
+      "authors": [
+        "Clionadh Raleigh",
+        "Andrew Linke",
+        "H\u00e5vard Hegre",
+        "Joakim Karlsen"
+      ],
+      "summary": "Introduces ACLED, a geocoded event-level dataset for political violence and protest with actor and event typing.",
+      "assumptions": [
+        "Event coding protocols can produce comparable records across countries and years."
+      ],
+      "contributions": [
+        "Provides high-frequency geospatial conflict event data used in forecasting and causal studies."
+      ],
+      "claims": [
+        "Event-level data improve temporal and spatial precision relative to annual conflict panels."
+      ],
+      "conclusions": [
+        "Event-level data improve temporal and spatial precision relative to annual conflict panels."
+      ],
+      "limitations": [
+        "Reporting bias and heterogeneous media coverage can affect event observability."
+      ],
+      "future_work": [
+        "Expand validation and harmonization against alternative event datasets."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Event-level data improve temporal and spatial precision relative to annual conflict panels."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Event coding protocols can produce comparable records across countries and years."
+        }
+      ]
+    },
+    {
+      "id": "S019",
+      "title": "In data we trust? A comparison of UCDP GED and ACLED conflict events datasets",
+      "url": "https://doi.org/10.1177/0010836711434463",
+      "source_type": "paper",
+      "citation": "Kristine Eck (2012). In data we trust? A comparison of UCDP GED and ACLED conflict events datasets. Cooperation and Conflict. https://doi.org/10.1177/0010836711434463",
+      "venue": "Cooperation and Conflict",
+      "year": 2012,
+      "authors": [
+        "Kristine Eck"
+      ],
+      "summary": "Compares UCDP GED and ACLED and documents substantive differences in event coverage and coding practices.",
+      "assumptions": [
+        "Dataset construction rules materially influence empirical findings."
+      ],
+      "contributions": [
+        "Benchmark comparison for event-data selection and robustness diagnostics."
+      ],
+      "claims": [
+        "Cross-dataset discrepancies are non-trivial and can alter inferences."
+      ],
+      "conclusions": [
+        "Cross-dataset discrepancies are non-trivial and can alter inferences."
+      ],
+      "limitations": [
+        "Comparison period and conflict theaters may not generalize universally."
+      ],
+      "future_work": [
+        "Develop harmonized mapping protocols and sensitivity reporting standards."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Cross-dataset discrepancies are non-trivial and can alter inferences."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Dataset construction rules materially influence empirical findings."
+        }
+      ]
+    },
+    {
+      "id": "S020",
+      "title": "Introducing the UCDP Georeferenced Event Dataset",
+      "url": "https://doi.org/10.1177/0022343313484347",
+      "source_type": "paper",
+      "citation": "Ralph Sundberg; Erik Melander (2013). Introducing the UCDP Georeferenced Event Dataset. Journal of Peace Research. https://doi.org/10.1177/0022343313484347",
+      "venue": "Journal of Peace Research",
+      "year": 2013,
+      "authors": [
+        "Ralph Sundberg",
+        "Erik Melander"
+      ],
+      "summary": "Introduces UCDP GED and details event definitions, actor coding, and geolocation protocols.",
+      "assumptions": [
+        "Consistent event definitions improve reproducibility of conflict measurement."
+      ],
+      "contributions": [
+        "Establishes a widely used georeferenced conflict-event data foundation."
+      ],
+      "claims": [
+        "Event-level coding enables disaggregated conflict dynamics analysis."
+      ],
+      "conclusions": [
+        "Event-level coding enables disaggregated conflict dynamics analysis."
+      ],
+      "limitations": [
+        "Coverage still depends on source reporting and coding resources."
+      ],
+      "future_work": [
+        "Further standardization and uncertainty annotation for event geocoding."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Event-level coding enables disaggregated conflict dynamics analysis."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Consistent event definitions improve reproducibility of conflict measurement."
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "title": "Difference-in-differences with variation in treatment timing",
+      "url": "https://doi.org/10.1016/j.jeconom.2021.03.014",
+      "source_type": "paper",
+      "citation": "Andrew Goodman-Bacon (2021). Difference-in-differences with variation in treatment timing. Journal of Econometrics. https://doi.org/10.1016/j.jeconom.2021.03.014",
+      "venue": "Journal of Econometrics",
+      "year": 2021,
+      "authors": [
+        "Andrew Goodman-Bacon"
+      ],
+      "summary": "Formalizes identification and estimation in staggered-adoption DID settings with treatment-effect heterogeneity.",
+      "assumptions": [
+        "Group-time parallel trends conditional on design and covariates.",
+        "No anticipation or explicitly modeled anticipation windows."
+      ],
+      "contributions": [
+        "Provides estimands and robust aggregators avoiding invalid TWFE weighting."
+      ],
+      "claims": [
+        "Conventional TWFE can be biased under heterogeneity in dynamic effects."
+      ],
+      "conclusions": [
+        "Conventional TWFE can be biased under heterogeneity in dynamic effects."
+      ],
+      "limitations": [
+        "Requires sufficient untreated comparison support for each group-time cell."
+      ],
+      "future_work": [
+        "Extend to continuous treatment and interference settings."
+      ],
+      "key_equations": [
+        "ATT(g,t) = E[Y_t(g)-Y_t(0) | G=g]",
+        "ATT^o = sum_{g,t} w_{g,t} ATT(g,t)"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Conventional TWFE can be biased under heterogeneity in dynamic effects."
+        },
+        {
+          "atom_type": "equation",
+          "content": "ATT(g,t) = E[Y_t(g)-Y_t(0) | G=g]"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Group-time parallel trends conditional on design and covariates."
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "title": "Estimating dynamic treatment effects in event studies with heterogeneous treatment effects",
+      "url": "https://doi.org/10.1016/j.jeconom.2020.09.006",
+      "source_type": "paper",
+      "citation": "Liyang Sun; Sarah Abraham (2021). Estimating dynamic treatment effects in event studies with heterogeneous treatment effects. Journal of Econometrics. https://doi.org/10.1016/j.jeconom.2020.09.006",
+      "venue": "Journal of Econometrics",
+      "year": 2021,
+      "authors": [
+        "Liyang Sun",
+        "Sarah Abraham"
+      ],
+      "summary": "Shows standard event-study regressions can produce misleading dynamic effects under heterogeneous treatment timing and proposes alternative estimators.",
+      "assumptions": [
+        "Potential outcomes satisfy cohort-specific parallel trends restrictions for identification."
+      ],
+      "contributions": [
+        "Diagnoses contamination in lead/lag coefficients and offers corrected estimation strategy."
+      ],
+      "claims": [
+        "Apparent pretrends can be artifacts of heterogeneous dynamic effects."
+      ],
+      "conclusions": [
+        "Apparent pretrends can be artifacts of heterogeneous dynamic effects."
+      ],
+      "limitations": [
+        "Implementation requires careful cohort-time support and weighting choices."
+      ],
+      "future_work": [
+        "Develop robust inference under clustering and few groups."
+      ],
+      "key_equations": [
+        "Y_it = alpha_i + lambda_t + sum_k beta_k D^k_it + epsilon_it"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Apparent pretrends can be artifacts of heterogeneous dynamic effects."
+        },
+        {
+          "atom_type": "equation",
+          "content": "Y_it = alpha_i + lambda_t + sum_k beta_k D^k_it + epsilon_it"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Potential outcomes satisfy cohort-specific parallel trends restrictions for identification."
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "title": "Revisiting Event-Study Designs: Robust and Efficient Estimation",
+      "url": "https://doi.org/10.1093/restud/rdae007",
+      "source_type": "paper",
+      "citation": "Kirill Borusyak; Xavier Jaravel; Jann Spiess (2024). Revisiting Event-Study Designs: Robust and Efficient Estimation. Review of Economic Studies. https://doi.org/10.1093/restud/rdae007",
+      "venue": "Review of Economic Studies",
+      "year": 2024,
+      "authors": [
+        "Kirill Borusyak",
+        "Xavier Jaravel",
+        "Jann Spiess"
+      ],
+      "summary": "Develops robust and efficient event-study estimators for staggered adoption with improved finite-sample properties.",
+      "assumptions": [
+        "Design matrix and weighting choices align with valid untreated counterfactual construction."
+      ],
+      "contributions": [
+        "Provides efficiency gains and clearer interpretation of dynamic effects."
+      ],
+      "claims": [
+        "Estimator family improves robustness relative to canonical TWFE event studies."
+      ],
+      "conclusions": [
+        "Estimator family improves robustness relative to canonical TWFE event studies."
+      ],
+      "limitations": [
+        "Complexity increases relative to simpler linear panel setups."
+      ],
+      "future_work": [
+        "Package implementations for broader applied uptake and diagnostics."
+      ],
+      "key_equations": [
+        "theta = argmin (Y - X theta)' W (Y - X theta)"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Estimator family improves robustness relative to canonical TWFE event studies."
+        },
+        {
+          "atom_type": "equation",
+          "content": "theta = argmin (Y - X theta)' W (Y - X theta)"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Design matrix and weighting choices align with valid untreated counterfactual construction."
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "title": "Two-way fixed effects and differences-in-differences with heterogeneous treatment effects: a survey",
+      "url": "https://doi.org/10.1093/ectj/utac017",
+      "source_type": "paper",
+      "citation": "Cl\u00e9ment de Chaisemartin; Xavier D\u2019Haultf\u0153uille (2022). Two-way fixed effects and differences-in-differences with heterogeneous treatment effects: a survey. The Econometrics Journal. https://doi.org/10.1093/ectj/utac017",
+      "venue": "The Econometrics Journal",
+      "year": 2022,
+      "authors": [
+        "Cl\u00e9ment de Chaisemartin",
+        "Xavier D\u2019Haultf\u0153uille"
+      ],
+      "summary": "Survey of TWFE and DID heterogeneity issues, summarizing identification failures and practical alternatives.",
+      "assumptions": [
+        "Applied researchers need design-specific estimands, not generic TWFE coefficients."
+      ],
+      "contributions": [
+        "Consolidates methodological diagnostics and recommended estimators for staggered treatment."
+      ],
+      "claims": [
+        "Negative weighting and heterogeneous effects can invalidate naive TWFE interpretation."
+      ],
+      "conclusions": [
+        "Negative weighting and heterogeneous effects can invalidate naive TWFE interpretation."
+      ],
+      "limitations": [
+        "Survey coverage cannot fully resolve estimator choice for all applied contexts."
+      ],
+      "future_work": [
+        "Standardize diagnostic reporting in empirical DID papers."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Negative weighting and heterogeneous effects can invalidate naive TWFE interpretation."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Applied researchers need design-specific estimands, not generic TWFE coefficients."
+        }
+      ]
+    },
+    {
+      "id": "S025",
+      "title": "Robust Inference With Multiway Clustering",
+      "url": "https://doi.org/10.1198/jbes.2010.07136",
+      "source_type": "paper",
+      "citation": "A. Colin Cameron; Jonah B. Gelbach; Douglas L. Miller (2011). Robust Inference With Multiway Clustering. Journal of Business & Economic Statistics. https://doi.org/10.1198/jbes.2010.07136",
+      "venue": "Journal of Business & Economic Statistics",
+      "year": 2011,
+      "authors": [
+        "A. Colin Cameron",
+        "Jonah B. Gelbach",
+        "Douglas L. Miller"
+      ],
+      "summary": "Introduces multiway cluster-robust variance estimation for panel settings with multiple dependence dimensions.",
+      "assumptions": [
+        "Error correlation is strong within defined cluster dimensions."
+      ],
+      "contributions": [
+        "Enables valid inference when clustering is needed along multiple axes."
+      ],
+      "claims": [
+        "One-way clustering can severely understate uncertainty in multi-dimensional dependence settings."
+      ],
+      "conclusions": [
+        "One-way clustering can severely understate uncertainty in multi-dimensional dependence settings."
+      ],
+      "limitations": [
+        "Finite-cluster performance can remain fragile with very few clusters."
+      ],
+      "future_work": [
+        "Improve small-sample corrections and wild-bootstrap defaults."
+      ],
+      "key_equations": [
+        "V_hat = V_1 + V_2 - V_{1,2}"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "One-way clustering can severely understate uncertainty in multi-dimensional dependence settings."
+        },
+        {
+          "atom_type": "equation",
+          "content": "V_hat = V_1 + V_2 - V_{1,2}"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Error correlation is strong within defined cluster dimensions."
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "title": "On the Use of Two-Way Fixed Effects Regression Models for Causal Inference with Panel Data",
+      "url": "https://doi.org/10.1017/pan.2020.33",
+      "source_type": "paper",
+      "citation": "Kosuke Imai; In Song Kim (2020). On the Use of Two-Way Fixed Effects Regression Models for Causal Inference with Panel Data. Political Analysis. https://doi.org/10.1017/pan.2020.33",
+      "venue": "Political Analysis",
+      "year": 2020,
+      "authors": [
+        "Kosuke Imai",
+        "In Song Kim"
+      ],
+      "summary": "Clarifies assumptions required for causal interpretation of two-way fixed effects panel regressions.",
+      "assumptions": [
+        "Strict exogeneity and parallel counterfactual trends under specified conditioning set."
+      ],
+      "contributions": [
+        "Provides an applied roadmap for diagnosing when TWFE is or is not causal."
+      ],
+      "claims": [
+        "TWFE causal claims require explicit and testable design assumptions."
+      ],
+      "conclusions": [
+        "TWFE causal claims require explicit and testable design assumptions."
+      ],
+      "limitations": [
+        "Guidance cannot salvage designs lacking credible identification variation."
+      ],
+      "future_work": [
+        "Integrate robustness diagnostics and alternative estimands in standard workflows."
+      ],
+      "key_equations": [
+        "Y_it = alpha_i + lambda_t + beta D_it + X_it'gamma + epsilon_it"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "TWFE causal claims require explicit and testable design assumptions."
+        },
+        {
+          "atom_type": "equation",
+          "content": "Y_it = alpha_i + lambda_t + beta D_it + X_it'gamma + epsilon_it"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Strict exogeneity and parallel counterfactual trends under specified conditioning set."
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "title": "Synthetic Difference In Differences",
+      "url": "https://doi.org/10.3386/w25532",
+      "source_type": "paper",
+      "citation": "Dmitry Arkhangelsky; Susan Athey; David Hirshberg; Guido Imbens; Stefan Wager (2019). Synthetic Difference In Differences. National Bureau of Economic Research. https://doi.org/10.3386/w25532",
+      "venue": "National Bureau of Economic Research",
+      "year": 2019,
+      "authors": [
+        "Dmitry Arkhangelsky",
+        "Susan Athey",
+        "David Hirshberg",
+        "Guido Imbens",
+        "Stefan Wager"
+      ],
+      "summary": "Proposes synthetic difference-in-differences combining synthetic-control balancing with DID identification.",
+      "assumptions": [
+        "Pre-treatment balancing captures latent trends needed for counterfactual construction."
+      ],
+      "contributions": [
+        "Bridges DID and synthetic control for improved panel causal estimation."
+      ],
+      "claims": [
+        "Method improves fit and causal estimation in settings with limited treated units."
+      ],
+      "conclusions": [
+        "Method improves fit and causal estimation in settings with limited treated units."
+      ],
+      "limitations": [
+        "Performance depends on pre-treatment data richness and donor-pool quality."
+      ],
+      "future_work": [
+        "Generalize to staggered adoption and continuous intensity settings."
+      ],
+      "key_equations": [
+        "tau_hat = (Y_bar_treated_post - Y_bar_treated_pre) - (Y_bar_synth_post - Y_bar_synth_pre)"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Method improves fit and causal estimation in settings with limited treated units."
+        },
+        {
+          "atom_type": "equation",
+          "content": "tau_hat = (Y_bar_treated_post - Y_bar_treated_pre) - (Y_bar_synth_post - Y_bar_synth_pre)"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Pre-treatment balancing captures latent trends needed for counterfactual construction."
+        }
+      ]
+    },
+    {
+      "id": "S028",
+      "title": "SOLAR INFLUENCES ON CLIMATE",
+      "url": "https://doi.org/10.1029/2009rg000282",
+      "source_type": "paper",
+      "citation": "L. J. Gray; J. Beer; M. Geller; J. D. Haigh; M. Lockwood; K. Matthes; U. Cubasch; D. Fleitmann; G. Harrison; L. Hood; J. Luterbacher; G. A. Meehl; D. Shindell; B. van Geel; W. White (2010). SOLAR INFLUENCES ON CLIMATE. Reviews of Geophysics...",
+      "venue": "Reviews of Geophysics",
+      "year": 2010,
+      "authors": [
+        "L. J. Gray",
+        "J. Beer",
+        "M. Geller",
+        "J. D. Haigh",
+        "M. Lockwood",
+        "K. Matthes"
+      ],
+      "summary": "Comprehensive review of solar influences on climate via irradiance, UV, stratospheric, and energetic-particle pathways.",
+      "assumptions": [
+        "Solar forcing pathways can be separated from internal climate variability and anthropogenic forcings."
+      ],
+      "contributions": [
+        "Synthesizes mechanisms and evidence strength for solar-climate linkages."
+      ],
+      "claims": [
+        "Solar forcing contributes to variability but is insufficient to explain recent anthropogenic warming trends."
+      ],
+      "conclusions": [
+        "Solar forcing contributes to variability but is insufficient to explain recent anthropogenic warming trends."
+      ],
+      "limitations": [
+        "Attribution uncertainty remains for regional responses and indirect pathways."
+      ],
+      "future_work": [
+        "Improve coupled chemistry-climate attribution and long-horizon reconstructions."
+      ],
+      "key_equations": [
+        "DeltaF = (1 - alpha)/4 * DeltaTSI"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Solar forcing contributes to variability but is insufficient to explain recent anthropogenic warming trends."
+        },
+        {
+          "atom_type": "equation",
+          "content": "DeltaF = (1 - alpha)/4 * DeltaTSI"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Solar forcing pathways can be separated from internal climate variability and anthropogenic forcings."
+        }
+      ]
+    },
+    {
+      "id": "S029",
+      "title": "The Solar Cycle",
+      "url": "https://doi.org/10.1007/lrsp-2015-4",
+      "source_type": "paper",
+      "citation": "David H. Hathaway (2015). The Solar Cycle. Living Reviews in Solar Physics. https://doi.org/10.1007/lrsp-2015-4",
+      "venue": "Living Reviews in Solar Physics",
+      "year": 2015,
+      "authors": [
+        "David H. Hathaway"
+      ],
+      "summary": "Detailed review of solar-cycle phenomenology, magnetic dynamics, and forecasting challenges.",
+      "assumptions": [
+        "Sunspot number remains a meaningful proxy for large-scale magnetic activity."
+      ],
+      "contributions": [
+        "Consolidates cycle variability facts and implications for prediction methods."
+      ],
+      "claims": [
+        "Solar-cycle amplitude and timing remain only partially predictable across cycles."
+      ],
+      "conclusions": [
+        "Solar-cycle amplitude and timing remain only partially predictable across cycles."
+      ],
+      "limitations": [
+        "Underlying dynamo uncertainty limits deterministic long-lead forecasts."
+      ],
+      "future_work": [
+        "Integrate helioseismology and flux-transport constraints in predictive models."
+      ],
+      "key_equations": [
+        "R = k(10g + s)"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Solar-cycle amplitude and timing remain only partially predictable across cycles."
+        },
+        {
+          "atom_type": "equation",
+          "content": "R = k(10g + s)"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Sunspot number remains a meaningful proxy for large-scale magnetic activity."
+        }
+      ]
+    },
+    {
+      "id": "S030",
+      "title": "Solar cycle prediction",
+      "url": "https://doi.org/10.1007/s41116-020-0022-z",
+      "source_type": "paper",
+      "citation": "Krist\u00f3f Petrovay (2020). Solar cycle prediction. Living Reviews in Solar Physics. https://doi.org/10.1007/s41116-020-0022-z",
+      "venue": "Living Reviews in Solar Physics",
+      "year": 2020,
+      "authors": [
+        "Krist\u00f3f Petrovay"
+      ],
+      "summary": "Survey of precursor, extrapolation, and model-based methods for sunspot-cycle prediction, including performance diagnostics for recent cycles.",
+      "assumptions": [
+        "Statistical regularities in historical sunspot records remain informative for future cycles."
+      ],
+      "contributions": [
+        "Benchmarks prediction classes and discusses sunspot-number series revision implications."
+      ],
+      "claims": [
+        "Some precursor methods achieved comparatively stable performance across recent cycles."
+      ],
+      "conclusions": [
+        "Some precursor methods achieved comparatively stable performance across recent cycles."
+      ],
+      "limitations": [
+        "Structural uncertainty and data revisions degrade method stability."
+      ],
+      "future_work": [
+        "Improve hybrid statistical-physical models for cycle 25 and beyond."
+      ],
+      "key_equations": [
+        "R(t) = R0 + sum_i a_i phi_i(t)",
+        "R_max, R_min, t_max definitions for cycle diagnostics"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Some precursor methods achieved comparatively stable performance across recent cycles."
+        },
+        {
+          "atom_type": "equation",
+          "content": "R(t) = R0 + sum_i a_i phi_i(t)"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Statistical regularities in historical sunspot records remain informative for future cycles."
+        }
+      ]
+    },
+    {
+      "id": "S031",
+      "title": "The Revised Sunspot Record in Comparison to Cosmogenic Radionuclide-Based Solar Activity Reconstructions",
+      "url": "https://doi.org/10.1007/s11207-016-0969-z",
+      "source_type": "paper",
+      "citation": "Raimund Muscheler; Florian Adolphi; Konstantin Herbst; Andreas Nilsson (2016). The Revised Sunspot Record in Comparison to Cosmogenic Radionuclide-Based Solar Activity Reconstructions. Solar Physics. https://doi.org/10.1007/s11207-016-0969-...",
+      "venue": "Solar Physics",
+      "year": 2016,
+      "authors": [
+        "Raimund Muscheler",
+        "Florian Adolphi",
+        "Konstantin Herbst",
+        "Andreas Nilsson"
+      ],
+      "summary": "Compares revised sunspot records against cosmogenic-radionuclide reconstructions and implications for long-run solar variability inference.",
+      "assumptions": [
+        "Radionuclide-based reconstructions provide independent constraints on long-term solar activity."
+      ],
+      "contributions": [
+        "Cross-validates revised instrumental sunspot records with proxy reconstructions."
+      ],
+      "claims": [
+        "Revisions reduce specific historical inconsistencies across datasets."
+      ],
+      "conclusions": [
+        "Revisions reduce specific historical inconsistencies across datasets."
+      ],
+      "limitations": [
+        "Proxy calibration and dating uncertainties remain material."
+      ],
+      "future_work": [
+        "Joint inversion of proxy and instrumental records with uncertainty propagation."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Revisions reduce specific historical inconsistencies across datasets."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Radionuclide-based reconstructions provide independent constraints on long-term solar activity."
+        }
+      ]
+    },
+    {
+      "id": "S032",
+      "title": "Re-evaluation of Predictive Models in Light of New Data: Sunspot Number Version 2.0",
+      "url": "https://doi.org/10.1007/s11207-016-0965-3",
+      "source_type": "paper",
+      "citation": "A. Gkana; L. Zachilas (2016). Re-evaluation of Predictive Models in Light of New Data: Sunspot Number Version 2.0. Solar Physics. https://doi.org/10.1007/s11207-016-0965-3",
+      "venue": "Solar Physics",
+      "year": 2016,
+      "authors": [
+        "A. Gkana",
+        "L. Zachilas"
+      ],
+      "summary": "Re-evaluates solar-cycle predictive models under Sunspot Number Version 2.0.",
+      "assumptions": [
+        "Data revisions can materially alter forecast model ranking and calibration."
+      ],
+      "contributions": [
+        "Systematically reassesses predictive skill under revised sunspot series."
+      ],
+      "claims": [
+        "Model performance rankings shift under updated sunspot calibration."
+      ],
+      "conclusions": [
+        "Model performance rankings shift under updated sunspot calibration."
+      ],
+      "limitations": [
+        "Evaluation depends on finite historical-cycle samples."
+      ],
+      "future_work": [
+        "Re-calibrate operational forecasts under continuously updated records."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Model performance rankings shift under updated sunspot calibration."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Data revisions can materially alter forecast model ranking and calibration."
+        }
+      ]
+    },
+    {
+      "id": "S033",
+      "title": "Solar Cycle Prediction",
+      "url": "https://doi.org/10.12942/lrsp-2010-6",
+      "source_type": "paper",
+      "citation": "Krist\u00f3f Petrovay (2010). Solar Cycle Prediction. Living Reviews in Solar Physics. https://doi.org/10.12942/lrsp-2010-6",
+      "venue": "Living Reviews in Solar Physics",
+      "year": 2010,
+      "authors": [
+        "Krist\u00f3f Petrovay"
+      ],
+      "summary": "Review of solar-cycle prediction methods and historical forecast performance.",
+      "assumptions": [
+        "Historical cycle behavior provides predictive signal for upcoming cycles."
+      ],
+      "contributions": [
+        "Taxonomy of prediction approaches and their empirical record."
+      ],
+      "claims": [
+        "Method families differ substantially in lead-time and reliability tradeoffs."
+      ],
+      "conclusions": [
+        "Method families differ substantially in lead-time and reliability tradeoffs."
+      ],
+      "limitations": [
+        "Cycle-to-cycle nonstationarity constrains long-horizon certainty."
+      ],
+      "future_work": [
+        "Couple dynamo physics and statistical learning for better forecasts."
+      ],
+      "key_equations": [
+        "R = k(10g + s)"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Method families differ substantially in lead-time and reliability tradeoffs."
+        },
+        {
+          "atom_type": "equation",
+          "content": "R = k(10g + s)"
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Historical cycle behavior provides predictive signal for upcoming cycles."
+        }
+      ]
+    },
+    {
+      "id": "S034",
+      "title": "Forecasting trends in food security with real time data",
+      "url": "https://doi.org/10.1038/s43247-024-01698-9",
+      "source_type": "paper",
+      "citation": "Joschka Herteux; Christoph Raeth; Giulia Martini; Amine Baha; Kyriacos Koupparis; Ilaria Lauzana; Duccio Piovani (2024). Forecasting trends in food security with real time data. Communications Earth & Environment. https://doi.org/10.1038/s4...",
+      "venue": "Communications Earth & Environment",
+      "year": 2024,
+      "authors": [
+        "Joschka Herteux",
+        "Christoph Raeth",
+        "Giulia Martini",
+        "Amine Baha",
+        "Kyriacos Koupparis",
+        "Ilaria Lauzana"
+      ],
+      "summary": "Abstract Early warning systems are an essential tool for effective humanitarian action",
+      "claims": [
+        "Abstract Early warning systems are an essential tool for effective humanitarian action."
+      ],
+      "conclusions": [
+        "Abstract Early warning systems are an essential tool for effective humanitarian action."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract Early warning systems are an essential tool for effective humanitarian action."
+        }
+      ]
+    },
+    {
+      "id": "S035",
+      "title": "Identification of quantile treatment effects in difference-in-differences settings with staggered adoption",
+      "url": "https://doi.org/10.1016/j.econlet.2024.111792",
+      "source_type": "paper",
+      "citation": "Xiaofeng Li; Lihua Lin (2024). Identification of quantile treatment effects in difference-in-differences settings with staggered adoption. Economics Letters. https://doi.org/10.1016/j.econlet.2024.111792",
+      "venue": "Economics Letters",
+      "year": 2024,
+      "authors": [
+        "Xiaofeng Li",
+        "Lihua Lin"
+      ],
+      "summary": "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project.",
+      "claims": [
+        "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+      ],
+      "conclusions": [
+        "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This source contributes evidence relevant to climate-conflict or panel-causal design choices in this project."
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "title": "Measurement issues in conflict event data: Addressing some misconceptions about what drives differences between human-coded event datasets",
+      "url": "https://doi.org/10.1177/20531680251362440",
+      "source_type": "paper",
+      "citation": "Magnus \u00d6berg; Mert Can Yilmaz (2025). Measurement issues in conflict event data: Addressing some misconceptions about what drives differences between human-coded event datasets. Research & Politics. https://doi.org/10.1177/20531680251362440",
+      "venue": "Research & Politics",
+      "year": 2025,
+      "authors": [
+        "Magnus \u00d6berg",
+        "Mert Can Yilmaz"
+      ],
+      "summary": "Clionadh Raleigh, Roudabeh Kishi, and Andrew Linke recently compared their own Armed Conflict Location and Events Dataset (ACLED) to three other conflict event datasets in Humanities & Social Sciences Communications",
+      "claims": [
+        "Clionadh Raleigh, Roudabeh Kishi, and Andrew Linke recently compared their own Armed Conflict Location and Events Dataset (ACLED) to three other conflict event datasets in Humanities & Social Sciences Communications."
+      ],
+      "conclusions": [
+        "Clionadh Raleigh, Roudabeh Kishi, and Andrew Linke recently compared their own Armed Conflict Location and Events Dataset (ACLED) to three other conflict event datasets in Humanities & Social Sciences Communications."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Clionadh Raleigh, Roudabeh Kishi, and Andrew Linke recently compared their own Armed Conflict Location and Events Dataset (ACLED) to three other conflict event datasets in Humanities & Social Sciences Communications."
+        }
+      ]
+    },
+    {
+      "id": "S037",
+      "title": "The ERA5 global reanalysis",
+      "url": "https://doi.org/10.1002/qj.3803",
+      "source_type": "paper",
+      "citation": "Hans Hersbach; Bill Bell; Paul Berrisford; Shoji Hirahara; Andr\u00e1s Hor\u00e1nyi; Joaqu\u00edn Mu\u00f1oz\u2010Sabater; Julien Nicolas; Carole Peubey; Raluca Radu; Dinand Schepers; Adrian Simmons; Cornel Soci; Saleh Abdalla; Xavier Abellan; Gianpaolo Balsamo; Pe...",
+      "venue": "Quarterly Journal of the Royal Meteorological Society",
+      "year": 2020,
+      "authors": [
+        "Hans Hersbach",
+        "Bill Bell",
+        "Paul Berrisford",
+        "Shoji Hirahara",
+        "Andr\u00e1s Hor\u00e1nyi",
+        "Joaqu\u00edn Mu\u00f1oz\u2010Sabater"
+      ],
+      "summary": "Documents ERA5 reanalysis production, validation, and improvements over prior global reanalyses.",
+      "assumptions": [
+        "Data assimilation and model physics jointly recover coherent historical atmospheric states."
+      ],
+      "contributions": [
+        "Provides a foundational high-resolution climate reanalysis used for exposure covariates."
+      ],
+      "claims": [
+        "ERA5 improves temporal and spatial fidelity for many meteorological variables."
+      ],
+      "conclusions": [
+        "ERA5 improves temporal and spatial fidelity for many meteorological variables."
+      ],
+      "limitations": [
+        "Uncertainty persists in data-sparse regions and early-period observations."
+      ],
+      "future_work": [
+        "Continue back-extension and uncertainty characterization for long-run studies."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "ERA5 improves temporal and spatial fidelity for many meteorological variables."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Data assimilation and model physics jointly recover coherent historical atmospheric states."
+        }
+      ]
+    },
+    {
+      "id": "S038",
+      "title": "Measuring high level democratic principles using the V-Dem data",
+      "url": "https://doi.org/10.1177/0192512115622046",
+      "source_type": "paper",
+      "citation": "Michael Coppedge; Staffan Lindberg; Svend-Erik Skaaning; Jan Teorell (2016). Measuring high level democratic principles using the V-Dem data. International Political Science Review. https://doi.org/10.1177/0192512115622046",
+      "venue": "International Political Science Review",
+      "year": 2016,
+      "authors": [
+        "Michael Coppedge",
+        "Staffan Lindberg",
+        "Svend-Erik Skaaning",
+        "Jan Teorell"
+      ],
+      "summary": "While the definition of extended conceptions of democracy has been widely discussed, the measurement of these constructs has not attracted similar attention",
+      "conclusions": [
+        "While the definition of extended conceptions of democracy has been widely discussed, the measurement of these constructs has not attracted similar attention."
+      ]
+    },
+    {
+      "id": "S039",
+      "title": "Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization",
+      "url": "https://doi.org/10.5194/gmd-9-1937-2016",
+      "source_type": "paper",
+      "citation": "Veronika Eyring; Sandrine Bony; Gerald A. Meehl; Catherine A. Senior; Bjorn Stevens; Ronald J. Stouffer; Karl E. Taylor (2016). Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization. Geos...",
+      "venue": "Geoscientific Model Development",
+      "year": 2016,
+      "authors": [
+        "Veronika Eyring",
+        "Sandrine Bony",
+        "Gerald A. Meehl",
+        "Catherine A. Senior",
+        "Bjorn Stevens",
+        "Ronald J. Stouffer"
+      ],
+      "summary": "Defines CMIP6 experimental design and federated model intercomparison structure used for scenario-based climate inputs.",
+      "assumptions": [
+        "Coordinated experiment protocols improve comparability across climate models."
+      ],
+      "contributions": [
+        "Establishes DECK and scenario experiments that underpin many climate projection workflows."
+      ],
+      "claims": [
+        "Standardized protocols increase interoperability and benchmarkability of projections."
+      ],
+      "conclusions": [
+        "Standardized protocols increase interoperability and benchmarkability of projections."
+      ],
+      "limitations": [
+        "Model structural uncertainty and scenario divergence remain substantial."
+      ],
+      "future_work": [
+        "Refine process-oriented diagnostics and emergent constraint integration."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Standardized protocols increase interoperability and benchmarkability of projections."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Coordinated experiment protocols improve comparability across climate models."
+        }
+      ]
+    },
+    {
+      "id": "S040",
+      "title": "Event Studies with a Continuous Treatment",
+      "url": "https://doi.org/10.1257/pandp.20241047",
+      "source_type": "paper",
+      "citation": "Brantly Callaway; Andrew Goodman-Bacon; Pedro H. C. Sant'Anna (2024). Event Studies with a Continuous Treatment. AEA Papers and Proceedings. https://doi.org/10.1257/pandp.20241047",
+      "venue": "AEA Papers and Proceedings",
+      "year": 2024,
+      "authors": [
+        "Brantly Callaway",
+        "Andrew Goodman-Bacon",
+        "Pedro H. C. Sant'Anna"
+      ],
+      "summary": "This paper builds on the identification results and estimation tools for continuous difference-in-difference designs in Callaway, Goodman-Bacon, and Sant'Anna (2024) to discuss aggregation strategies for event studies with continuous treatments",
+      "claims": [
+        "This paper builds on the identification results and estimation tools for continuous difference-in-difference designs in Callaway, Goodman-Bacon, and Sant'Anna (2024) to discuss aggregation strategies for event studies with continuous treatments."
+      ],
+      "conclusions": [
+        "This paper builds on the identification results and estimation tools for continuous difference-in-difference designs in Callaway, Goodman-Bacon, and Sant'Anna (2024) to discuss aggregation strategies for event studies with continuous treatments."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "This paper builds on the identification results and estimation tools for continuous difference-in-difference designs in Callaway, Goodman-Bacon, and Sant'Anna (2024) to discuss aggregation strategies for event studies wi..."
+        }
+      ]
+    },
+    {
+      "id": "S041",
+      "title": "Transhumant Pastoralism, Climate Change, and Conflict in Africa",
+      "url": "https://doi.org/10.1093/restud/rdae027",
+      "source_type": "paper",
+      "citation": "Eoin F McGuirk; Nathan Nunn (2024). Transhumant Pastoralism, Climate Change, and Conflict in Africa. Review of Economic Studies. https://doi.org/10.1093/restud/rdae027",
+      "venue": "Review of Economic Studies",
+      "year": 2024,
+      "authors": [
+        "Eoin F McGuirk",
+        "Nathan Nunn"
+      ],
+      "summary": "Abstract We consider the effects of climate change on seasonally migrant populations that herd livestock\u2014i.e",
+      "claims": [
+        "Abstract We consider the effects of climate change on seasonally migrant populations that herd livestock\u2014i.e."
+      ],
+      "conclusions": [
+        "Abstract We consider the effects of climate change on seasonally migrant populations that herd livestock\u2014i.e."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Abstract We consider the effects of climate change on seasonally migrant populations that herd livestock\u2014i.e."
+        }
+      ]
+    },
+    {
+      "id": "S042",
+      "title": "Climate, flood, and attitudes toward violence: micro-level evidence from Karamoja, Uganda",
+      "url": "https://doi.org/10.1007/s10113-023-02054-x",
+      "source_type": "paper",
+      "citation": "Nina von Uexkull; Agnese Loy; Marco d'Errico (2023). Climate, flood, and attitudes toward violence: micro-level evidence from Karamoja, Uganda. Regional Environmental Change. https://doi.org/10.1007/s10113-023-02054-x",
+      "venue": "Regional Environmental Change",
+      "year": 2023,
+      "authors": [
+        "Nina von Uexkull",
+        "Agnese Loy",
+        "Marco d'Errico"
+      ],
+      "summary": "Using household-level panel surveys in Karamoja (Uganda), the paper estimates that destructive flood exposure increases support for violence, while tested economic/governance mediators do not explain the effect. This matters because it shows climate-shock security pathways are not captured by income-only mechanisms and...",
+      "assumptions": [
+        "Self-reported flood exposure captures treatment timing and intensity sufficiently for panel estimation.",
+        "Sequential ignorability is required for mediation identification; sensitivity analysis evaluates departures from this assumption.",
+        "Household panel responses are comparable across survey rounds for within-unit changes in violence attitudes."
+      ],
+      "contributions": [
+        "Provides micro-level panel evidence linking flood exposure to increased support for violence in a high-vulnerability region.",
+        "Tests candidate mediation pathways through perceived/real socioeconomic conditions and government support perceptions.",
+        "Uses sensitivity analysis around ACME to assess robustness of mediation inferences under residual confounding."
+      ],
+      "claims": [
+        "Flood exposure is associated with higher support for violence in the Karamoja household panel.",
+        "Estimated mediators based on socioeconomic deterioration and government support perceptions do not significantly mediate the flood-violence-attitude effect."
+      ],
+      "conclusions": [
+        "Climate hazards can raise violence-support attitudes in conflict-affected settings, but economic-channel explanations alone are insufficient.",
+        "Conflict-prevention policy should not rely only on post-disaster economic cushioning when violence-risk channels are broader."
+      ],
+      "limitations": [
+        "Outcome is support for violence rather than observed violent behavior.",
+        "Only two survey rounds limit dynamic tracking of persistence and recovery.",
+        "Context-specific evidence from Karamoja may not transport directly to all developing-country settings."
+      ],
+      "future_work": [
+        "Run higher-frequency follow-up surveys (including phone/SMS) to capture post-hazard recovery trajectories.",
+        "Investigate additional micro-level causal mechanisms beyond economic shocks and government-support perceptions."
+      ],
+      "notation_seeds": [
+        "ACME: average causal mediation effect used for mechanism decomposition checks.",
+        "Sensitivity parameter rho for mediator-outcome residual correlation in mediation robustness analysis."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "Abstract",
+          "content": "Flood exposure was associated with greater support for the use of violence in Karamoja household panel data."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "Sensitivity analysis section",
+          "content": "Mediation identification depends on sequential ignorability and is stress-tested with residual-correlation sensitivity."
+        },
+        {
+          "atom_type": "limitation",
+          "locator": "Conclusion",
+          "content": "Only two survey rounds constrain assessment of long-run effect persistence and recovery."
+        }
+      ]
+    },
+    {
+      "id": "S043",
+      "title": "The impact of conflict on food security: evidence from household data in Ethiopia and Malawi",
+      "url": "https://doi.org/10.1186/s40066-023-00447-z",
+      "source_type": "paper",
+      "citation": "James Muriuki; Darren Hudson; Syed Fuad (2023). The impact of conflict on food security: evidence from household data in Ethiopia and Malawi. Agriculture & Food Security. https://doi.org/10.1186/s40066-023-00447-z",
+      "venue": "Agriculture & Food Security",
+      "year": 2023,
+      "authors": [
+        "James Muriuki",
+        "Darren Hudson",
+        "Syed Fuad"
+      ],
+      "summary": "Using household-level Living Standards Measurement Survey data for Ethiopia and Malawi, this paper applies a modified difference-in-differences design to estimate the causal effect of violent conflict exposure on food consumption score. The study finds large negative effects and larger losses under conflict-plus-climat...",
+      "assumptions": [
+        "Conflict exposure coding in the previous 12 months is measured consistently across survey waves.",
+        "Conditional comparability of treated and untreated households after controls and fixed effects.",
+        "Modified DiD estimator assumptions from de Chaisemartin and D\u2019Haultfoeuille framework are adequate for heterogeneous treatment timing in this setting."
+      ],
+      "contributions": [
+        "Provides household-level causal estimates of conflict effects on food security in Ethiopia and Malawi.",
+        "Quantifies interaction magnitudes when conflict co-occurs with drought or flood shocks.",
+        "Supplies granular evidence for targeting humanitarian and stabilization interventions."
+      ],
+      "claims": [
+        "Conflict exposure reduces food consumption score on average by 6.84 units (~16.13%).",
+        "Estimated food-security losses are larger in conflict years when drought or flood shocks are also present."
+      ],
+      "conclusions": [
+        "Violent conflict has strong negative household-level food-security effects in both country samples.",
+        "Joint conflict-climate shocks materially amplify welfare losses and should be explicitly modeled in risk frameworks."
+      ],
+      "limitations": [
+        "Analysis is restricted to available LSMS waves and conflict-linkage resolution at household locations.",
+        "External validity beyond Ethiopia and Malawi requires caution due to context-specific agricultural and conflict structures."
+      ],
+      "future_work": [
+        "Extend analysis to more countries with harmonized household and geocoded conflict panels.",
+        "Evaluate additional welfare channels beyond food consumption score, including nutrition and coping strategies."
+      ],
+      "key_equations": [
+        "FS_it = beta_0 + beta_1 Conflict_it + beta_2 X_it + beta_3 C_t + delta_i + gamma_t + epsilon_it",
+        "alpha_DiD = E[FS_i1 - FS_i0 | Conflict=1] - E[FS_i1 - FS_i0 | Conflict=0]"
+      ],
+      "notation_seeds": [
+        "FS_it: household food consumption score outcome.",
+        "Conflict_it: treatment indicator for conflict exposure.",
+        "delta_i and gamma_t: household and year fixed effects.",
+        "alpha_DiD: average treatment effect in difference-in-differences framework."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "equation",
+          "locator": "Methods and procedures, Eq. (1)",
+          "content": "FS_it = beta_0 + beta_1 Conflict_it + beta_2 X_it + beta_3 C_t + delta_i + gamma_t + epsilon_it"
+        },
+        {
+          "atom_type": "equation",
+          "locator": "Difference-in-differences strategy, Eq. (2)",
+          "content": "alpha_DiD = E[FS_i1 - FS_i0 | Conflict=1] - E[FS_i1 - FS_i0 | Conflict=0]"
+        },
+        {
+          "atom_type": "claim",
+          "locator": "Abstract Results",
+          "content": "Conflict exposure decreases food consumption score by roughly 16.13% on average in combined analysis."
+        },
+        {
+          "atom_type": "parameter",
+          "locator": "Conclusions",
+          "content": "Combined conflict-plus-flood estimate is about a 35.20% decline in food consumption score."
+        }
+      ]
+    },
+    {
+      "id": "S044",
+      "title": "Stacked Difference-in-Differences",
+      "url": "https://doi.org/10.3386/w32054",
+      "source_type": "report",
+      "citation": "Coady Wing; Seth M. Freedman; Alex Hollingsworth (2024). Stacked Difference-in-Differences. NBER Working Paper. https://doi.org/10.3386/w32054",
+      "venue": "NBER Working Paper",
+      "year": 2024,
+      "authors": [
+        "Coady Wing",
+        "Seth M. Freedman",
+        "Alex Hollingsworth"
+      ],
+      "summary": "Defines the trimmed aggregate ATT estimand for staggered-adoption DID and shows identification issues in naive stacked regressions; proposes weighted stacked DID that preserves causal interpretation and event-time comparability.",
+      "assumptions": [
+        "Parallel-trends style assumptions hold within each valid sub-experiment used in the stacked design.",
+        "The trimmed event window includes only adoption cohorts with identified group-time effects across all selected leads/lags.",
+        "Treatment timing and dynamic effects can be heterogeneous, requiring explicit weighting across group-time cells."
+      ],
+      "contributions": [
+        "Introduces trimmed aggregate ATT as a compositional-balance-preserving target parameter for staggered DID.",
+        "Derives why unweighted stacked DID can apply inconsistent implicit weights and fail to identify an average causal effect.",
+        "Provides weighted stacked regression guidance and code resources for practical implementation."
+      ],
+      "claims": [
+        "Naive stacked DID does not generally identify a coherent average causal estimand when adoption timing and treatment effects are heterogeneous.",
+        "A weighted stacked DID can identify a trimmed aggregate ATT that is interpretable over event time."
+      ],
+      "conclusions": [
+        "Researchers should align stacked DID estimators with explicit target weights and trimmed cohort windows to avoid compositional artifacts."
+      ],
+      "limitations": [
+        "Guidance focuses on staggered binary adoption structures and still relies on strong identifying assumptions.",
+        "Empirical performance can depend on event-window choices and finite-sample composition."
+      ],
+      "future_work": [
+        "Extend weighted stacked DID diagnostics to settings with richer covariate dynamics and non-binary exposures."
+      ],
+      "key_equations": [
+        "theta_{kappa,e} = sum_{a in Omega_kappa} (N_a^D / N_{Omega_kappa}^D) * ATT(a, a+e)"
+      ],
+      "notation_seeds": [
+        "ATT(a, a+e): group-time treatment effect for cohort first treated at time a evaluated at event time e.",
+        "Omega_kappa: trimmed set of adoption cohorts with complete support over selected event window."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Naive stacked DID does not generally identify a coherent average causal estimand when adoption timing and treatment effects are heterogeneous."
+        }
+      ]
+    },
+    {
+      "id": "S045",
+      "title": "Designing Difference in Difference Studies With Staggered Treatment Adoption: Key Concepts and Practical Guidelines",
+      "url": "https://doi.org/10.3386/w31842",
+      "source_type": "report",
+      "citation": "Seth M. Freedman; Alex Hollingsworth; Kosali I. Simon; Coady Wing; Madeline Yozwiak (2023). Designing Difference in Difference Studies With Staggered Treatment Adoption: Key Concepts and Practical Guidelines. NBER Working Paper. https://doi...",
+      "venue": "NBER Working Paper",
+      "year": 2023,
+      "authors": [
+        "Seth M. Freedman",
+        "Alex Hollingsworth",
+        "Kosali I. Simon",
+        "Coady Wing",
+        "Madeline Yozwiak"
+      ],
+      "summary": "Practice-oriented guide for staggered DID designs that decomposes multi-period analyses into 2x2 sub-experiments, identifies bias channels in legacy estimators, and provides stepwise design and diagnostic checklists for applied social-policy research.",
+      "assumptions": [
+        "Causal interpretation requires comparing treated groups to valid controls that are untreated in the relevant sub-experiment window.",
+        "Staggered-treatment designs should avoid contaminated comparisons between early-treated and late-treated units.",
+        "Dynamic and cohort-specific heterogeneity should be anticipated in specification and diagnostics."
+      ],
+      "contributions": [
+        "Translates modern staggered-DID econometric critiques into an applied design checklist.",
+        "Provides implementation guidance with code-oriented examples for public-health and social-policy data.",
+        "Clarifies how to select and audit 2x2 components inside complex staggered adoption panels."
+      ],
+      "claims": [
+        "Many legacy staggered DID specifications can be biased because they average over invalid or negatively weighted comparisons.",
+        "Explicit design choices about sub-experiments improve causal interpretability and robustness."
+      ],
+      "conclusions": [
+        "Applied researchers should design staggered DID studies around transparent sub-experiment selection and modern heterogeneity-robust estimators."
+      ],
+      "limitations": [
+        "Guide is methodological and not a topic-specific empirical estimate for solar-conflict relationships.",
+        "Focus is strongest for binary treatment settings without rich time-varying covariate complications."
+      ],
+      "future_work": [
+        "Integrate guidance with broader causal designs that include continuous treatment intensity and richer mediation structures."
+      ],
+      "key_equations": [
+        "DID = (Ybar_treated,post - Ybar_treated,pre) - (Ybar_control,post - Ybar_control,pre)"
+      ],
+      "notation_seeds": [
+        "2x2 DID sub-experiment framing for each adoption cohort and event window.",
+        "Staggered adoption decomposition as weighted aggregation of cohort-time comparisons."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Many legacy staggered DID specifications can be biased because they average over invalid or negatively weighted comparisons."
+        }
+      ]
+    }
+  ]
+}

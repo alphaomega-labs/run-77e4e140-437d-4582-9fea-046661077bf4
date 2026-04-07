@@ -1,0 +1,23 @@
+{
+  "artifacts": [],
+  "code": [],
+  "created_at": "2026-04-07T13:22:44.472357+00:00",
+  "paper": {
+    "bibtex": "paper/references.bib",
+    "latex": "paper/main.tex",
+    "pdf": "paper/main.pdf",
+    "thumbnail": "paper/thumbnail.png"
+  },
+  "phases": [
+    "writing_presentation"
+  ],
+  "session_id": "77e4e140-437d-4582-9fea-046661077bf4",
+  "sources": null,
+  "workspace": {
+    "experiments": "experiments",
+    "knowledge": "knowledge",
+    "paper_data": "paper/data",
+    "paper_figures": "paper/figures",
+    "paper_tables": "paper/tables"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "report_type": "figure_readability_audit",
+  "results": [
+    {
+      "pdf_path": "paper/figures/iter_1/fig_c1_event_dynamics.pdf",
+      "png_path": "experiments/sunspot_validation/iter_1/figure_checks/fig_c1_event_dynamics.png",
+      "status": "pass",
+      "size_bytes": 111227,
+      "message": "Rasterized successfully."
+    },
+    {
+      "pdf_path": "paper/figures/iter_1/fig_c2_lattice_heatmap.pdf",
+      "png_path": "experiments/sunspot_validation/iter_1/figure_checks/fig_c2_lattice_heatmap.png",
+      "status": "pass",
+      "size_bytes": 100247,
+      "message": "Rasterized successfully."
+    },
+    {
+      "pdf_path": "paper/figures/iter_1/fig_c3_calibration_utility.pdf",
+      "png_path": "experiments/sunspot_validation/iter_1/figure_checks/fig_c3_calibration_utility.png",
+      "status": "pass",
+      "size_bytes": 84150,
+      "message": "Rasterized successfully."
+    }
+  ]
+}

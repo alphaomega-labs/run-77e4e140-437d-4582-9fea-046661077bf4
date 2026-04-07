@@ -1,0 +1,99 @@
+{
+  "generated_at_utc": "2026-04-07T03:22:43.560483+00:00",
+  "figures": [
+    "paper/figures/iter_23/fig_c1_event_dynamics.pdf",
+    "paper/figures/iter_23/fig_c2_lattice_heatmap.pdf",
+    "paper/figures/iter_23/fig_c3_calibration_utility.pdf"
+  ],
+  "tables": [
+    "paper/tables/iter_23/tab_c1_estimator_comparison.tex",
+    "paper/tables/iter_23/tab_c1_support_diagnostics.tex",
+    "paper/tables/iter_23/tab_c2_robust_null_decision.tex",
+    "paper/tables/iter_23/tab_c3_comparator_parity_audit.tex",
+    "paper/tables/iter_23/tab_c3_deployment_feasibility.tex",
+    "paper/tables/iter_23/tab_sympy_theorem_checks.csv"
+  ],
+  "datasets": [
+    "paper/data/iter_23/iter_23_synthetic_panel.csv",
+    "paper/data/iter_23/dmm_c1_estimator_lattice.csv",
+    "paper/data/iter_23/dmm_c2_robust_null_lattice.csv",
+    "paper/data/iter_23/dmm_c3_forecast_scores.csv",
+    "paper/data/iter_23/dmm_c3_calibration_scores.csv",
+    "paper/data/iter_23/dmm_c3_utility_scores.csv"
+  ],
+  "sympy_report": "experiments/sunspot_validation/iter_23/sympy/sympy_validation_report.json",
+  "appendix": [
+    "paper/appendix/iter_23/appendix_c1_placebo_and_pretrend_audit.tex",
+    "paper/appendix/iter_23/appendix_c2_counterexample_log.tex",
+    "paper/appendix/iter_23/appendix_c3_deployment_feasibility.tex"
+  ],
+  "figure_captions": {
+    "paper/figures/iter_23/fig_c1_event_dynamics.pdf": {
+      "panel_descriptions": [
+        "Left panel: event-time ATT profiles with confidence bands by lag family.",
+        "Right panel: mean causal aggregate Theta_{kappa,E} across estimator baselines."
+      ],
+      "variables": "ATT, event time in months, estimator baseline, Theta_{kappa,E}",
+      "takeaways": "Heterogeneity-robust baselines and TWFE-like baselines are directionally similar in the synthetic panel, while no-solar ablation remains at zero by construction.",
+      "uncertainty": "Bands use 95% normal-approximation intervals from per-specification standard errors."
+    },
+    "paper/figures/iter_23/fig_c2_lattice_heatmap.pdf": {
+      "panel_descriptions": [
+        "Left panel: lattice-level decision-invariance failure rates by dataset and sunspot version.",
+        "Right panel: mean coefficient under each falsification/comparator baseline."
+      ],
+      "variables": "Failure rate, mean coefficient, dataset source, sunspot version",
+      "takeaways": "Invalid-control counterexample runs produce expected instability and are explicitly rejected in the robust-null audit.",
+      "uncertainty": "Cell means aggregate seed-level variability; detailed intervals are in tabular lattice outputs."
+    },
+    "paper/figures/iter_23/fig_c3_calibration_utility.pdf": {
+      "panel_descriptions": [
+        "Left panel: calibration reliability curves by model baseline.",
+        "Right panel: utility deltas across deployment subsets with no-harm threshold reference."
+      ],
+      "variables": "Predicted probability, observed frequency, utility delta by subset",
+      "takeaways": "Aggregate performance is near-null for some baselines while subset-level utility can remain positive under parity constraints.",
+      "uncertainty": "Seed-averaged traces; spread and no-harm pass rates are reported in table outputs."
+    }
+  },
+  "claim_support_status": {
+    "dmm-c1": {
+      "status": "mixed",
+      "reason": "Synthetic execution supports estimand mechanics and robustness workflow, but real ACLED/UCDP evidence is missing.",
+      "appendix_artifact": "paper/appendix/iter_23/appendix_c1_placebo_and_pretrend_audit.tex"
+    },
+    "dmm-c2": {
+      "status": "mixed",
+      "reason": "Counterexample logic and robust-null lattice checks execute as designed; empirical closure awaits real data availability.",
+      "appendix_artifact": "paper/appendix/iter_23/appendix_c2_counterexample_log.tex"
+    },
+    "dmm-c3": {
+      "status": "mixed",
+      "reason": "Comparator parity and subset utility decomposition run reproducibly on synthetic panel; real-data transportability remains unresolved.",
+      "appendix_artifact": "paper/appendix/iter_23/appendix_c3_deployment_feasibility.tex"
+    }
+  },
+  "confirmatory_analysis_outcomes": [
+    {
+      "analysis": "Leave-one-region-out proxy via geography holdout",
+      "effect": "left_unchanged",
+      "claim_id": "dmm-c1"
+    },
+    {
+      "analysis": "Pseudo-event and invalid-control falsification",
+      "effect": "weakened",
+      "claim_id": "dmm-c2"
+    },
+    {
+      "analysis": "Subset utility with no-harm constraints",
+      "effect": "strengthened",
+      "claim_id": "dmm-c3"
+    }
+  ],
+  "negative_results_count": 1772,
+  "real_data_available": {
+    "acled": false,
+    "ucdp": false,
+    "silso": true
+  }
+}

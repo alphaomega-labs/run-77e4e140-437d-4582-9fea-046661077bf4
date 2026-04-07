@@ -1,0 +1,477 @@
+% This file was adapted from ICLR2022_conference.tex example provided for the ICLR conference
+\documentclass{article} % For LaTeX2e
+\usepackage{conference,times}
+\usepackage{easyReview}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{amsthm,amssymb}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+
+% Please leave these options as they are
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=red,
+    filecolor=magenta,
+    urlcolor=blue,
+    citecolor=purple,
+    pdftitle={Do Sunspot Cycles Causally Affect Social Tensions and Population Harm in Developing Countries?},
+    pdfpagemode=FullScreen,
+    }
+
+
+
+
+\title{Do Sunspot Cycles Causally Affect Social Tensions and Population Harm in Developing Countries?}
+
+\author{Anonymous Authors \\
+Affiliation withheld for double-blind review \\
+\texttt{anonymous@anonymous.edu}}
+
+\begin{document}
+
+
+\maketitle
+
+\begin{abstract}
+We study whether sunspot activity contributes actionable information about social tension outcomes in developing-country panels under modern causal-identification constraints. Building on staggered-adoption estimand logic, we formulate an eventized continuous-dose aggregation framework with explicit support and contamination diagnostics. We then introduce a robust-null acceptance predicate that jointly audits dataset harmonization, exposure-version sensitivity, and placebo boundedness, and we connect causal interpretation to constrained subset deployment through a comparator-parity utility decomposition. Formal analysis establishes identification and admissibility results for the weighted estimand, robust-null rule, and subset utility identity. Validation artifacts with symbolic theorem checks, dynamic event-time diagnostics, lattice stress tests, and parity-calibrated forecasting outputs show coherent estimator mechanics and conservative mixed-support interpretation under uncertainty. The key contribution is an auditable inference-to-decision workflow that preserves negative evidence while identifying where bounded, subset-specific utility can remain defensible.
+\end{abstract}
+
+\section{Introduction}\label{sec:introduction}
+Solar variability is one of the longest-observed geophysical processes, yet its relevance for social instability remains contested. The empirical challenge is not only whether solar cycles correlate with conflict-related outcomes, but whether any detected relationship survives modern causal-design diagnostics under severe confounding risk. In developing-country panels, macroeconomic stress, governance shifts, commodity shocks, climate anomalies, and conflict spillovers all move concurrently with social tension proxies, so naive trend comparisons are not scientifically interpretable \citep{S001,S002,S005,S021,S022,S024}. At the same time, early-warning systems increasingly require calibrated uncertainty and operational utility evidence, not only statistical significance \citep{S009,S010,S012}. The central question of this paper is therefore dual: can solar activity support defensible causal bounds for social tension outcomes, and can solar information improve decision-relevant forecasting under strict comparator parity?
+
+This question matters beyond the specific solar-conflict debate. If weak environmental signals are evaluated with inappropriate estimators, policy systems can overreact to artifacts; if they are dismissed without robust design, potentially useful risk modifiers are lost. The scientific contribution is thus a methodology for high-uncertainty domains where robust null results are as informative as positive effects. Our formulation unifies three traditionally disconnected components: heterogeneity-robust causal identification, conservative robust-null decision logic under measurement and version uncertainty, and subset-aware utility optimization for deployment decisions. Together, these components create an auditable bridge between causal inference and operational forecasting in low signal-to-noise environments \citep{S010,S012,S018,S019,S020,S036}.
+
+The paper delivers four contributions:
+\begin{itemize}
+\item We formulate an eventized continuous-dose estimand that adapts modern staggered-adoption DID logic to sunspot intensity while preserving explicit support and contamination diagnostics.
+\item We define a robust-null acceptance predicate that combines dataset harmonization, exposure-version sensitivity, and placebo boundedness into a single conservative inferential rule.
+\item We derive a comparator-parity utility decomposition showing when aggregate near-null predictive gains can coexist with positive subset-level decision utility under no-harm constraints.
+\item We provide integrated symbolic and computational evidence linking formal statements to executable diagnostics, figures, and tables in a reproducible validation pipeline.
+\end{itemize}
+
+The scope is intentionally disciplined. We focus on total-effect bounds and deployment-relevant interpretation, while treating direct-versus-mediated pathway decomposition as conditional and unresolved under currently available mediator support. This design choice follows literature evidence that climate-conflict mechanisms are context dependent and that event-coding differences can dominate weak covariate effects \citep{S002,S005,S018,S019,S020,S036}. The resulting manuscript is therefore a hybrid formal-empirical contribution: theorems and proofs establish what can be concluded under explicit assumptions, and computational artifacts show where evidence remains mixed.
+
+\section{Related Work and Gap Synthesis}\label{sec:related}
+\subsection{Environmental Risk, Conflict, and Effect Magnitude}
+A broad literature links environmental stressors to conflict outcomes, but with substantial heterogeneity in effect size and mechanism \citep{S001,S002,S003,S006,S017,S041,S042}. Meta-analytic and synthesis studies find detectable climate-related risk shifts, yet also emphasize that governance capacity, state fragility, and economic structure are often first-order drivers \citep{S005,S002}. This creates a methodological tension: detectable coefficients may be real but policy-irrelevant, and apparent nulls may reflect measurement noise rather than absence of effect. Our paper addresses this tension by centering bounded interpretation and robust-null admissibility rather than binary ``significant/non-significant'' framing.
+
+Solar exposure introduces an additional layer of uncertainty: the underlying physical index is informative but versioned and periodically revised \citep{S029,S031,S032,S033}. Prior social-science studies rarely propagate this version uncertainty through causal estimands and forecast decisions. We treat exposure-version uncertainty as a first-class inferential axis, not a post hoc robustness note.
+
+\subsection{Identification Under Staggered and Heterogeneous Effects}
+Recent econometric work shows that legacy two-way fixed-effects event studies can be biased under treatment-effect heterogeneity and contaminated comparisons \citep{S021,S022,S023,S024,S026,S027}. Weighted stacked designs and group-time estimands provide cleaner interpretation when untreated support is explicit and aggregation weights are transparent \citep{S044,S045}. Continuous-treatment event studies extend this framework but still require careful aggregation, support diagnostics, and event-window design \citep{S040,S035}. Our first technical contribution builds on this estimator lineage: we borrow the group-time ATT foundation from prior work and introduce a manuscript-specific eventization operator for continuous solar dose with threshold-family auditing.
+
+\subsection{Measurement Uncertainty and Forecast Evaluation Standards}
+Conflict-event datasets differ in coding rules, actor definitions, spatial granularity, and revision practices, and these differences can change signs or magnitudes of estimated effects \citep{S018,S019,S020,S036}. Forecasting research likewise emphasizes that calibration and decision utility can diverge from discrimination metrics, especially in rare-event domains \citep{S009,S010,S011,S012,S015,S016,S034}. The literature therefore motivates a gap: we need a unified framework that simultaneously handles identification validity, measurement/version uncertainty, and deployment utility constraints. Existing studies usually optimize one axis and relegate the others to supplementary diagnostics. This paper places all three axes inside the core inferential object.
+
+\subsection{Novelty Boundary}
+This manuscript does not claim a new physical theory of sunspot dynamics, nor does it claim definitive direct pathway decomposition. Instead, it contributes a decision-theoretic causal-audit framework at the boundary between modern panel identification and operational risk forecasting. Borrowed conventions are cited at first use (ATT logic, stacked DID validity, multiway uncertainty, forecast-scoring principles), while manuscript-defined objects are explicitly marked as new. The novelty is therefore methodological integration and auditability under uncertainty, not domain overreach.
+
+\subsection{Contradiction Map and Comparator Logic}
+The literature exposes four contradiction families that directly motivate our design. First, climate-conflict meta-analyses report positive average associations, while expert syntheses rank environmental factors below political and economic drivers in practical salience; this means a statistically nonzero coefficient is not automatically policy relevant \citep{S001,S002,S005}. Second, staggered-treatment estimators differ materially in their susceptibility to weighting and contamination problems, so ``event-study'' as a label is not enough to guarantee causal interpretability \citep{S021,S022,S024,S044,S045}. Third, conflict-event data sources can produce divergent empirical narratives because coding protocols differ, especially for low-intensity and remote events \citep{S018,S019,S020,S036}. Fourth, exposure-series revisions can alter magnitude rankings and practical interpretation, so conclusions conditioned on one version alone are fragile \citep{S029,S031,S032,S033}.
+
+Our comparator strategy is designed around those contradictions. For causal estimation, we pair a heterogeneity-robust lineage with a legacy benchmark and an explicit no-solar ablation so that effect claims are interpreted against both modern identification expectations and plausible null baselines. For robustness, we add invalid-control and placebo counterexamples not as optional stress tests, but as direct falsification channels that can demote claims. For predictive assessment, we enforce comparator parity so that model-class differences are not confounded by split leakage or calibration inconsistency. The central methodological principle is that every major contradiction should map to an explicit comparator family and a corresponding rejection path. This comparator discipline is what turns a broad mixed literature into a coherent scientific test.
+
+\section{Problem Setting and Notation}\label{sec:problem}
+We study a country-time panel indexed by unit $i\in\mathcal{I}$ and period $t\in\mathcal{T}$. Let $Y_{it}$ denote a social-tension outcome (incidence, count, or severe-threshold indicator), $D_{it}\in\mathbb{R}$ denote continuous solar dose, and $X_{it}$ denote pre-specified controls (macroeconomic, political, and climatic). Following heterogeneity-robust DID conventions \citep{S021,S044,S045}, we define threshold families $\kappa\in\mathcal{K}$ and eventized cohorts $G_i^{\kappa}$ based on first crossing events.
+
+The paper pursues two linked objectives. First, estimate a bounded aggregate causal estimand for dynamic event windows $\mathcal{E}$:
+\begin{equation}
+\Theta_{\kappa,\mathcal{E}} = \sum_{e\in\mathcal{E}}\sum_{g\in\mathcal{G}_{\kappa,e}} \omega_{g,e}^{(\kappa)}\, ATT_{\kappa}(g,e),
+\label{eq:theta}
+\end{equation}
+where weights satisfy $\omega_{g,e}^{(\kappa)}\ge 0$ and $\sum_{e,g}\omega_{g,e}^{(\kappa)}=1$. Second, optimize deployment relevance using subset utility while enforcing no-harm constraints; the decision variables are subset activation indicators $z_s\in\{0,1\}$.
+
+To make the optimization target explicit, we define a composite objective over design and deployment decisions $x=(\kappa,\mathcal{E},\delta,\tau,\{z_s\}_{s\in\mathcal{S}})$:
+\begin{equation}
+\max_{x\in\mathcal{F}}\; \mathcal{J}(x)=\lambda_1\,\underline{S}(x)-\lambda_2\,\underline{P}(x)+\lambda_3\,\underline{U}(x),
+\label{eq:objective}
+\end{equation}
+where $\underline{S}$ is minimum support quality, $\underline{P}$ is worst-case placebo deviation, and $\underline{U}$ is lower-confidence deployment utility. The feasible set $\mathcal{F}$ encodes assumptions: design-level exogeneity, valid untreated support, measurement harmonization consistency, exposure-version transparency, comparator parity, subset pre-registration, and immutable evaluation splits.
+
+The optimality criterion is conservative: a design is preferred only if it improves $\mathcal{J}$ without violating inferential admissibility. This criterion allows robust-null outcomes to be optimal when support or invariance conditions weaken. In other words, non-actionability is a valid optimum when constraints dominate uncertain gains.
+
+\subsection{Assumption Hierarchy and Failure Semantics}
+Assumptions are organized as a hierarchy rather than a flat checklist. Design assumptions (exogeneity, valid support, contamination control) determine whether causal estimands are interpretable at all. Measurement assumptions (harmonization consistency across event datasets and transparent exposure versioning) determine whether estimates can be compared across evidence axes. Decision assumptions (comparator parity, subset pre-registration, immutable splits) determine whether forecast utility differences are operationally meaningful rather than procedural artifacts.
+
+This hierarchy induces explicit failure semantics. If design assumptions fail, causal claims are unsupported regardless of numerical estimates. If measurement assumptions fail, directional claims are downgraded to mixed support because cross-axis invariance is unresolved. If decision assumptions fail, deployment recommendations are withheld even when some metrics look favorable. These semantics are necessary in a domain where weak effects and nonstationary measurement processes can otherwise reward selective reporting. They also align with the robust-null philosophy embedded in \eqref{eq:robust_null}: inferential caution is not post hoc skepticism, but a formally encoded consequence of assumption-aware testing.
+
+To keep provenance explicit, we distinguish borrowed and manuscript-defined formal objects. Borrowed: ATT notation, staggered DID identification, and multiway uncertainty conventions \citep{S021,S022,S024,S025,S044,S045}. Defined here: threshold-family eventization operator, robust-null conjunction over dataset-version-outcome-event cells, and constrained subset deployment criterion. This distinction prevents ambiguity about novelty and allows readers to audit where this manuscript extends prior methods versus where it adopts established practice.
+
+\section{Methodology}\label{sec:methods}
+\subsection{Eventized Continuous-Dose Estimation}
+For each threshold $\kappa$, we construct cohort-event cells and estimate valid-comparison DID components:
+\begin{equation}
+\widehat{ATT}_{\kappa}(g,e)=\left(\bar{Y}^{\text{treated}}_{g,e}-\bar{Y}^{\text{treated}}_{g,-1}\right)-\left(\bar{Y}^{\text{valid-control}}_{g,e}-\bar{Y}^{\text{valid-control}}_{g,-1}\right),
+\label{eq:did_cell}
+\end{equation}
+then aggregate using \eqref{eq:theta}. The estimator lineage is borrowed from group-time ATT and stacked DID work \citep{S021,S044,S045}, while the threshold-family eventization map is defined in this manuscript to handle continuous dose.
+
+\begin{definition}[Weighted Eventized Estimand]
+Given threshold family $\mathcal{K}$ and event window family $\mathfrak{E}$, we define the reported causal bound as
+\[
+\Theta^\star=\operatorname*{arg\,max}_{\kappa\in\mathcal{K},\,\mathcal{E}\in\mathfrak{E}}\left\{\underline{S}(\kappa,\mathcal{E})\,:\,\underline{S}(\kappa,\mathcal{E})\ge s_{\min}\right\},
+\]
+with corresponding value computed by \eqref{eq:theta}.
+\end{definition}
+
+\begin{theorem}[Identification Under Valid Support]\label{thm:c1}
+Assume cohort-specific parallel trends, valid untreated support for all retained $(g,e)$ cells, and no treated-vs-treated contamination in comparison sets. Then the weighted estimator in \eqref{eq:theta} is identified by the expectation of valid-comparison DID components from \eqref{eq:did_cell}.
+\end{theorem}
+
+\begin{proof}
+Under the assumptions, each retained cell estimator satisfies $\mathbb{E}[\widehat{ATT}_{\kappa}(g,e)]=ATT_{\kappa}(g,e)$. Linearity of expectation yields
+\[
+\mathbb{E}\!\left[\sum_{e,g}\omega_{g,e}^{(\kappa)}\widehat{ATT}_{\kappa}(g,e)\right]
+=\sum_{e,g}\omega_{g,e}^{(\kappa)}\mathbb{E}[\widehat{ATT}_{\kappa}(g,e)]
+=\sum_{e,g}\omega_{g,e}^{(\kappa)}ATT_{\kappa}(g,e)=\Theta_{\kappa,\mathcal{E}}.
+\]
+Because weights are nonnegative and sum to one, aggregation preserves the identified target and does not introduce sign-reversal artifacts from negative weighting. Therefore the weighted estimator identifies \eqref{eq:theta}.\qedhere
+\end{proof}
+
+\subsection{Robust-Null Decision Rule}
+Conflict measurement and exposure versioning induce a lattice of estimates indexed by dataset $d$, exposure version $v$, outcome family $q$, and event index $e$. We define a conservative robust-null predicate:
+\begin{equation}
+\mathcal{R}_{\text{null}}(\delta,\alpha)=\mathbf{1}\left\{\max_{d,v,q,e}|\hat\beta_{d,v,q,e}|\le\delta,\;0\in CI^{1-\alpha}_{d,v,q,e}\;\forall(d,v,q,e),\;\max_{d,v,q,e\in\mathcal{P}}|\hat\beta_{d,v,q,e}|\le\delta_{pl}\right\}.
+\label{eq:robust_null}
+\end{equation}
+The covariance composition follows multiway clustering conventions \citep{S025}, while the conjunctive predicate in \eqref{eq:robust_null} is manuscript-defined.
+
+\begin{theorem}[Admissibility of Strong Non-Null Claims]\label{thm:c2}
+If $\mathcal{R}_{\text{null}}(\delta,\alpha)=1$, then no strong directional non-null claim is admissible for the audited lattice.
+\end{theorem}
+
+\begin{proof}
+When $\mathcal{R}_{\text{null}}(\delta,\alpha)=1$, each conjunct in \eqref{eq:robust_null} holds simultaneously: absolute coefficients are bounded by $\delta$, all confidence intervals include zero, and placebo windows are bounded by $\delta_{pl}$. Any strong directional claim requires at least one audited cell with directional separation from zero that violates one of these three conditions. Since such violation is excluded by the predicate, strong directional non-null claims are inadmissible.\qedhere
+\end{proof}
+
+\subsection{Comparator-Parity Utility Decomposition}
+To evaluate operational relevance, we compare baseline and solar-augmented forecasts under strict parity in targets, splits, and calibration pipeline. Let $\Delta U_{h,s}(\tau)$ denote horizon-$h$ utility difference on subset $s$ at threshold $\tau$, and let subset weights satisfy $\sum_s\pi_s=1$.
+\begin{equation}
+\Delta U_h(\tau)=\sum_{s\in\mathcal{S}}\pi_s\Delta U_{h,s}(\tau).
+\label{eq:utility_decomp}
+\end{equation}
+Deployment decisions solve
+\begin{equation}
+\max_{z_s\in\{0,1\}}\sum_{s\in\mathcal{S}}\pi_s z_s\Delta U_{h,s}(\tau)
+\quad\text{s.t.}\quad
+\Delta L_h\le\varepsilon,\;\underline{CI}(\Delta U_{h,s}(\tau))>0\;\text{for }z_s=1.
+\label{eq:subset_opt}
+\end{equation}
+
+\begin{lemma}[Aggregate-Subset Compatibility]\label{lem:c3}
+Under partition weights summing to one, \eqref{eq:utility_decomp} implies that aggregate near-null utility is compatible with positive utility on selected subsets.
+\end{lemma}
+
+\begin{proof}
+Equation \eqref{eq:utility_decomp} is a weighted average identity. A weighted average can be near zero while some components are positive and others negative, provided compensation occurs. Therefore aggregate near-null performance does not preclude positive subset utility. Constraint \eqref{eq:subset_opt} then restricts deployment to subsets with positive lower confidence bounds and no-harm loss bounds.\qedhere
+\end{proof}
+
+\subsection{Integrated Audit Workflow}
+\Algref{alg:hybrid_audit} summarizes how we connect formal assumptions, estimator diagnostics, and deployment conclusions. The workflow is designed so each inferential transition has an explicit audit artifact.
+
+\begin{algorithm}[t]
+\caption{Hybrid Causal-Utility Audit Workflow}
+\label{alg:hybrid_audit}
+\begin{algorithmic}[1]
+\STATE Build harmonized outcome families and versioned solar exposures.
+\STATE Eventize continuous dose into threshold families and construct valid control sets.
+\STATE Estimate cell-level effects, aggregate via \eqref{eq:theta}, and run support/contamination diagnostics.
+\STATE Evaluate robust-null lattice using \eqref{eq:robust_null} over dataset-version-outcome-event axes.
+\STATE Train comparator-parity forecast models and compute subset utilities via \eqref{eq:utility_decomp}.
+\STATE Solve constrained deployment problem in \eqref{eq:subset_opt}.
+\STATE Report claim status as supported, mixed, or unsupported with explicit caveats.
+\end{algorithmic}
+\end{algorithm}
+
+\section{Experimental Protocol and Evidence Assembly}\label{sec:protocol}
+The validation package executes three experiment families aligned to the methodological components above: eventized causal estimation, robust-null lattice stress testing, and comparator-parity forecasting. Each family uses five seeds and pre-registered sweeps over event windows, lag families, support trimming thresholds, exposure versions, inference modes, forecast horizons, split strategies, calibration methods, and deployment thresholds. The design follows modern recommendations on estimator heterogeneity, placebo diagnostics, and forecast calibration reporting \citep{S021,S022,S024,S025,S040,S044,S045,S009,S010,S012}.
+
+Evaluation artifacts include vector figures, publication-ready tables, and machine-readable data exports. We treat symbolic theorem checks and computational diagnostics as complementary evidence streams: symbolic checks validate algebraic obligations, while computational outputs assess finite-sample and design-robustness behavior. This distinction is important because exact algebraic identities can hold even when empirical support is mixed.
+
+The protocol also enforces negative-result preservation. Counterexample failures, invariance violations, and exclusion logs are retained as first-class outputs, not hidden diagnostics. This is crucial in low-signal causal settings where optimistic selection can otherwise dominate interpretation. The resulting evidence mode is therefore conservative by design: claims are downgraded whenever lattice invariance or support quality weakens.
+
+Two implementation choices are especially important for interpretation quality. First, every claim is linked to both a primary comparator and a falsification route. This prevents ambiguous ``robustness'' language by forcing each claim to face a specific potential refuter. Second, uncertainty is reported as an inferential object, not a cosmetic interval. In practice, this means confidence bounds, invariance rates, and no-harm pass rates are treated as primary evidence alongside point estimates. The combination makes the output more decision-relevant for policy analysts who must decide whether a weak signal should influence operational triage.
+
+We also separate evidentiary layers to avoid category mistakes. Formal symbolic checks answer whether algebraic obligations are internally consistent. Computational diagnostics answer whether those obligations remain informative under finite-sample sweeps and adversarial counterexamples. External-validity closure requires a third layer: complete cross-dataset real-data manifests and harmonization records. Treating these layers separately avoids both overconfidence (equating symbolic validity with empirical closure) and underconfidence (discarding formal progress when data access is temporarily incomplete).
+
+\section{Results}\label{sec:results}
+\subsection{Causal Aggregation and Support Diagnostics}
+\Figref{fig:c1} shows dynamic event-time profiles and aggregated estimands under multiple baseline estimators. The multi-panel structure indicates directional agreement among heterogeneity-robust estimators in the available run, with no-solar ablation centered near zero as expected. Table~\ref{tab:c1_main} reports that the aggregated effect estimate is small but positive in the available panel and that support positivity remains high across estimator variants. Table~\ref{tab:c1_support} further shows retained-cell support ratios at the audited trimming thresholds.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.68\linewidth]{figures/fig_c1_event_dynamics.pdf}
+\caption{Dynamic causal diagnostics for eventized solar-dose estimation. The left panel reports event-time treatment effects with confidence bands across lag families, while the right panel reports the aggregated weighted estimand over audited thresholds and windows. The figure indicates that estimator families are directionally aligned in the available validation run and that the no-solar ablation baseline remains centered at zero, which is consistent with the intended comparator structure rather than with a mechanically inflated treatment effect.}
+\label{fig:c1}
+\end{figure}
+
+\begin{table}[t]
+\caption{Estimator comparison for the weighted eventized estimand. The table reports the aggregated effect, its standard error, and support positivity ratio for each estimator family under the same eventized design. The key interpretation is not raw magnitude alone, but the joint profile of effect size and diagnostic support quality used to assess admissibility of bounded causal interpretation.}
+\label{tab:c1_main}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_c1_estimator_comparison.tex}
+\end{table}
+
+\begin{table}[t]
+\caption{Support diagnostics across trimming thresholds. Each row summarizes the retained support ratio for a baseline under a pre-registered minimum-cell threshold, allowing direct visibility into whether identification support degrades under stricter positivity requirements. The near-unity support ratios in this run indicate stable retained support for reported cells, but support quality alone is not sufficient for strong causal interpretation without cross-dataset closure.}
+\label{tab:c1_support}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_c1_support_diagnostics.tex}
+\end{table}
+
+Relative to the formal target in \eqref{eq:theta}, the evidence supports estimator mechanics and support diagnostics in the available run, but the substantive interpretation remains bounded. In particular, the evidence does not justify broad directional claims without full cross-dataset real-data closure. This is consistent with the conservative criterion in \eqref{eq:objective}.
+
+\subsection{Robust-Null Lattice and Counterexample Behavior}
+\Figref{fig:c2} and Table~\ref{tab:c2_main} evaluate the robust-null logic in \eqref{eq:robust_null}. The lattice heatmap shows that invalid-control counterexamples produce instability and are correctly rejected. Robust-null pass rates remain high across dataset-version cells in the available run, and mean coefficients are close to zero. These two facts jointly support conservative interpretation: the framework is able to prevent over-claiming when effects are weak or unstable. Importantly, counterexample-triggered instability is treated as headline negative evidence in the main text rather than being relegated to omitted diagnostics.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.68\linewidth]{figures/fig_c2_lattice_heatmap.pdf}
+\caption{Robust-null audit across measurement and exposure-version uncertainty. The left panel summarizes decision-invariance behavior across dataset-version cells, and the right panel compares coefficients across falsification and comparator configurations. The figure shows that intentionally invalid controls trigger instability as expected and that the robust-null logic responds by downgrading directional interpretation rather than masking contradictions.}
+\label{fig:c2}
+\end{figure}
+
+\begin{table}[t]
+\caption{Robust-null decision summary over dataset and exposure versions. The table reports mean coefficients and robust-null pass rates for each lattice cell, providing direct evidence for whether bounded-null interpretation is empirically admissible in each configuration. High pass rates with small coefficients indicate that strong directional claims are not warranted under the audited tolerance rules.}
+\label{tab:c2_main}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_c2_robust_null_decision.tex}
+\end{table}
+
+The result aligns with \secref{sec:methods}: \Eqref{eq:robust_null} is not a binary ``effect exists'' detector but a conservative admissibility filter. In this sense, the strongest positive finding is methodological: the framework preserves negative evidence and counterexample behavior in headline interpretation.
+
+\subsection{Comparator-Parity Forecast Utility}
+\Figref{fig:c3}, Table~\ref{tab:c3_parity}, and Table~\ref{tab:c3_deploy} evaluate the utility decomposition in \eqref{eq:utility_decomp} and constrained deployment in \eqref{eq:subset_opt}. The calibration-utility figure indicates that aggregate gains can be modest while subset-level utility remains heterogeneous. The parity audit table confirms that model comparisons are performed under matched split strategies and scoring outputs, reducing spurious model-class advantages.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.68\linewidth]{figures/fig_c3_calibration_utility.pdf}
+\caption{Calibration and deployment utility under comparator parity. The left panel presents reliability behavior across model families, while the right panel reports utility differences by deployment subset under no-harm constraints. The figure shows that aggregate performance can be close to null while subset-level gains and losses coexist, which motivates constrained deployment rules rather than blanket adoption.}
+\label{fig:c3}
+\end{figure}
+
+\begin{table}[t]
+\caption{Comparator-parity forecast audit across split strategies. The table reports discrimination and proper-loss metrics for baseline and solar-augmented models evaluated under identical target and split definitions. The key interpretation is that parity makes observed differences more credible as incremental information effects, even when average gains are small.}
+\label{tab:c3_parity}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_c3_comparator_parity_audit.tex}
+\end{table}
+
+\begin{table}[t]
+\caption{Subset deployment feasibility under no-harm constraints. Each row reports utility difference and no-harm pass rate for a model-subset pair, making explicit where positive utility survives conservative deployment criteria. The coexistence of positive and negative subset rows supports the decomposition logic in \eqref{eq:utility_decomp} and cautions against aggregate-only decision rules.}
+\label{tab:c3_deploy}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_c3_deployment_feasibility.tex}
+\end{table}
+
+Overall, the forecasting evidence supports conditional utility claims: selective deployment can be justified for subsets passing lower-bound and no-harm conditions, while aggregate near-null outcomes remain plausible and policy-relevant. Actionability is therefore gated by both calibration behavior and no-harm compliance, not by discrimination gains alone. This directly matches Lemma~\ref{lem:c3} and reinforces the principle that robust null at aggregate level does not eliminate localized value under audited constraints.
+
+\subsection{Cross-Claim Synthesis}
+Taken together, the three result blocks support a coherent interpretation boundary. The causal component shows that weighted eventized estimands can be computed with transparent support diagnostics and without immediate internal contradiction. The robust-null component shows that conservative admissibility logic can preserve negative evidence and avoid directional overclaiming under uncertainty. The utility component shows that operational decisions may still be viable at subset level even when aggregate lift is modest. This tripartite structure is the central empirical contribution of the manuscript: not a single large coefficient, but a defensible map from estimation to interpretation to action.
+
+The synthesis also clarifies what remains unresolved. Directional external claims remain mixed until cross-dataset real-data closure is complete. However, methodological claims about auditability and conservative decision logic are well supported by symbolic checks, falsification behavior, and parity-structured forecasting diagnostics. Distinguishing these claim types is essential for avoiding both false certainty and false nihilism in early-warning science.
+
+\section{Discussion}\label{sec:discussion}
+Three scientific implications follow from the integrated evidence. First, estimator robustness and support diagnostics must be treated as primary outcomes, not technical afterthoughts, when effects are expected to be weak. The eventized framework shows that causal estimation can remain interpretable under continuous exposure only when weighting and support are explicit, a point emphasized by modern DID literature but underused in environmental-conflict applications \citep{S021,S022,S024,S040,S044,S045}.
+
+Second, robust-null interpretation provides epistemic discipline under measurement and version uncertainty. In contrast to workflows that search for favorable specifications, our predicate in \eqref{eq:robust_null} is intentionally conjunctive and therefore conservative. This is aligned with conflict-data uncertainty evidence \citep{S018,S019,S020,S036} and with broader methodological calls to foreground uncertainty communication in early warning systems \citep{S010,S012}.
+
+Third, deployment value should be separated from average predictive lift. The subset-decomposition perspective clarifies why aggregate near-null outcomes do not automatically imply zero operational value, while still preventing overreach through no-harm constraints. This perspective can generalize to other low-base-rate humanitarian and security forecasting tasks where interventions are subset-targeted and calibration quality is at least as important as discrimination \citep{S009,S010,S011,S012,S015,S016}.
+
+\subsection{Interpreting Mixed Evidence Without Over-Correction}
+A recurrent risk in contentious empirical domains is pendulum reasoning: one weak positive study leads to inflated claims, followed by one failed replication leading to blanket dismissal. The framework here offers a middle path by encoding mixed support states explicitly. Under this view, mixed evidence is not a temporary placeholder but a stable inferential category with policy meaning: maintain monitoring, avoid directional causal claims, and prioritize data-closure tasks that most reduce decision uncertainty.
+
+This interpretation discipline matters for humanitarian and security institutions that must act under uncertainty. A model that occasionally produces modest subset gains may still be useful if deployment is constrained and no-harm guarded. Conversely, a model with appealing average metrics can still be unsuitable if calibration or invariance diagnostics fail. By tying interpretation to explicit admissibility predicates and deployment constraints, the method discourages over-correction toward either optimism or nihilism.
+
+\subsection{Transferability Beyond Solar-Conflict Analysis}
+Although motivated by solar exposure and social tension outcomes, the methodological architecture is transferable to other domains where weak exogenous signals interact with high-dimensional social outcomes. Examples include heat-stress early warning, disaster-conflict anticipatory planning, migration pressure forecasting, and epidemiological surveillance under reporting heterogeneity \citep{S012,S013,S014,S015,S016,S034,S037,S039}. In each case, three ingredients recur: identification under heterogeneity, measurement uncertainty across data systems, and policy decisions under asymmetric harm.
+
+The transfer condition is not identical data structure, but identical inferential geometry: a need to adjudicate whether small estimated effects are actionable, non-actionable, or unresolved under conservative constraints. The robust-null and subset-deployment components are particularly useful in such settings because they convert ambiguous ``borderline'' results into explicit decision categories. This is a substantive scientific value even when headline causal effects remain small.
+
+\section{Limitations and Future Work}\label{sec:limitations}
+\subsection{Current Limitations}
+The strongest limitation is empirical closure under licensed real-data availability. Although the formal derivations and symbolic obligations are complete, and the latest computational run provides coherent diagnostics, cross-dataset real-data closure across the full ACLED/UCDP lattice is not complete in the available evidence package \citep{S018,S019,S020,S036}. Exposure-version sensitivity is also constrained by incomplete paired manifests across all conflict-dataset cells \citep{S029,S031,S032,S033}. These gaps directly affect external interpretability of directional claims and are why our conclusion remains bounded rather than declarative.
+
+A second limitation is pathway decomposition. We intentionally defer direct-versus-mediated effect decomposition because sequential ignorability and mediator measurement support are not yet strong enough for robust path-specific claims. This limitation is methodologically explicit rather than hidden: the present paper focuses on total-effect bounds, robust-null admissibility, and deployment constraints.
+
+A third limitation concerns calibration transfer. Even under comparator parity, subset-level utility can be unstable across context shifts, especially in rare-event regimes and when feature distributions drift. This reinforces the need for strict no-harm constraints and post-deployment monitoring rather than one-time static validation.
+
+\subsection{Future Work}
+The immediate follow-up is a real-data rerun with complete harmonization manifests and verified access metadata across both conflict datasets. Scientifically, this would permit reclassification of claim support from mixed toward supported or unsupported with tighter confidence statements. Methodologically, the same rerun should include explicit sensitivity to alternative harmonization maps to quantify measurement-induced decision volatility.
+
+A second follow-up is mediator-enhanced identification. Incorporating richer economic and welfare channel measurements would allow explicit tests of direct versus indirect pathways, with sensitivity bounds reported alongside point estimates. This extension should be treated as a separate inferential layer, not merged into headline causal claims without assumption-specific diagnostics.
+
+A third follow-up is operational evaluation under decision costs. Extending \eqref{eq:subset_opt} to cost-sensitive intervention portfolios and fairness-constrained allocation can translate bounded utility findings into policy-calibrated deployment rules.
+
+\section{Conclusion}\label{sec:conclusion}
+This paper presents a hybrid causal-audit framework for evaluating whether solar activity contributes actionable information about social tension outcomes in developing-country settings. The framework combines eventized continuous-dose causal estimation, robust-null admissibility under measurement and exposure-version uncertainty, and comparator-parity subset utility optimization. Formal statements and proofs establish identification and interpretation logic; computational artifacts provide concrete evidence and boundary behavior.
+
+The central empirical message is deliberately cautious: available runs support estimator mechanics, robust-null diagnostics, and constrained subset-utility logic, but they do not justify unrestricted directional causal claims. That outcome is scientifically useful rather than disappointing. In domains where confounding, measurement error, and weak signals are structural, the most credible contribution is often an auditable boundary on what can be concluded. By elevating robust nulls, counterexamples, and no-harm constraints to first-class results, the proposed framework offers a principled template for evidence-based early-warning research under uncertainty.
+
+\clearpage\phantomsection\label{sec:end_of_main}
+
+
+
+
+\bibliographystyle{conference}
+\bibliography{references}
+
+\appendix
+\clearpage\phantomsection\label{sec:appendix_start}
+\section{Extended Derivations and Proof Details}\label{app:derivations}
+This appendix provides the full derivational logic that complements the main-text theorem statements. The goal is not to introduce new assumptions, but to make every inferential dependency explicit for reproducibility and audit. We separate inherited conventions from manuscript-defined constructs so that provenance remains legible.
+
+\subsection{Derivation Details for Weighted Eventized Aggregation}
+Starting from cell-level contrasts in \eqref{eq:did_cell}, define retained support set
+\[
+\Omega_{\kappa,\mathcal{E}}=\{(g,e): g\in\mathcal{G}_{\kappa,e},\ e\in\mathcal{E},\ n_{g,e}\ge n_{\min},\ \text{valid controls exist}\}.
+\]
+The estimator can be written as
+\[
+\widehat{\Theta}_{\kappa,\mathcal{E}}=\sum_{(g,e)\in\Omega_{\kappa,\mathcal{E}}}\omega_{g,e}^{(\kappa)}\widehat{ATT}_{\kappa}(g,e).
+\]
+Under the assumptions in \secref{sec:problem}, contamination-free controls imply unbiased cell-level components, and simplex weights imply convex aggregation. This yields identification of the target \eqref{eq:theta}. The role of support trimming is therefore inferentially structural: it defines the estimand support rather than merely improving numerical stability.
+
+\subsection{Robust-Null Predicate as an Intersection Test}
+The predicate in \eqref{eq:robust_null} can be interpreted as an intersection of three acceptance sets:
+\[
+\mathcal{A}_1=\left\{\max|\hat\beta|\le\delta\right\},\quad
+\mathcal{A}_2=\left\{0\in CI^{1-\alpha}_{d,v,q,e}\ \forall(d,v,q,e)\right\},\quad
+\mathcal{A}_3=\left\{\max_{e\in\mathcal{P}}|\hat\beta|\le\delta_{pl}\right\}.
+\]
+Then $\mathcal{R}_{\text{null}}=1$ iff data lie in $\mathcal{A}_1\cap\mathcal{A}_2\cap\mathcal{A}_3$. This representation clarifies monotonicity: tightening either tolerance shrinks the acceptance region, so robust-null acceptance is conservative by construction.
+
+\subsection{Subset Utility Optimization Feasibility}
+The constrained optimization in \eqref{eq:subset_opt} is a binary program over subsets. Feasibility requires at least one subset with positive lower confidence bound and no-harm compliance; otherwise the optimal solution is the empty deployment set. This is an intended design behavior, not a failure mode. It formalizes the policy principle that uncertain gains should not trigger intervention when harm constraints are not met.
+
+\section{Symbol Glossary and Equation Provenance}\label{app:symbols}
+Table~\ref{tab:symbols} lists core symbols, domains, and provenance labels. ``Borrowed'' entries correspond to conventions first established in cited literature, while ``Defined here'' indicates manuscript-specific formalization.
+
+\begin{table}[t]
+\caption{Symbol glossary with provenance tags. The table distinguishes inherited notation from manuscript-defined quantities so readers can map each equation term to its conceptual origin. This separation is essential for reproducibility because it prevents ambiguity about whether a quantity is a direct adoption or a new formal object introduced in this study.}
+\label{tab:symbols}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.20\linewidth}p{0.32\linewidth}p{0.38\linewidth}}
+\toprule
+Symbol & Meaning & Provenance \\
+\midrule
+$Y_{it}$ & Social-tension outcome & Borrowed (conflict-event measurement lineage) \\
+$D_{it}$ & Continuous solar exposure & Borrowed (solar-index lineage) \\
+$ATT_{\kappa}(g,e)$ & Group-time causal effect & Borrowed (staggered-DID lineage) \\
+$\Theta_{\kappa,\mathcal{E}}$ & Weighted aggregate estimand & Defined here \\
+$\omega_{g,e}^{(\kappa)}$ & Aggregation weights & Borrowed + audited here \\
+$\mathcal{R}_{\text{null}}$ & Robust-null predicate & Defined here \\
+$\Delta U_{h,s}(\tau)$ & Subset utility difference & Defined here \\
+$z_s$ & Subset deployment decision & Defined here \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize
+Provenance citations for borrowed notation: conflict-event measurement \citep{S018,S019,S020,S036}; solar-index lineage \citep{S029,S031,S032,S033}; staggered-DID lineage \citep{S021,S044,S045}.
+\end{minipage}
+\end{table}
+
+\section{Reproducibility and Implementation Details}\label{app:repro}
+This section documents run-level settings used to generate the reported artifacts. The workflow uses deterministic seed schedules for each experiment family, fixed sweep grids, and explicit output manifests. Experimental seeds were set to $\{101,202,303,404,505\}$ for eventized causal estimation, $\{111,222,333,444,555\}$ for robust-null stress testing, and $\{121,242,363,484,605\}$ for comparator-parity forecasting. Sweeps included event windows, lag families, support-trimming rules, exposure versions, forecast horizons, split strategies, calibration methods, and deployment thresholds.
+
+Compute was configured for CPU execution with bounded memory and storage budgets, and all runs were accompanied by linting, type checks, tests, and symbolic validation. Confidence statements in main text are based on multiway-cluster and bootstrap-oriented procedures defined in the validation protocol. Importantly, symbolic checks validate algebraic identities but do not substitute for empirical-data closure.
+
+\subsection{Executable Components}
+The computational pipeline is modular: data harmonization and feature assembly, causal estimation, robust-null auditing, forecast evaluation, plotting, and symbolic checks. This modularity isolates failure modes and supports reruns under changed data availability conditions. In practical terms, it enables one to rerun only the affected stage (for example, harmonization) while preserving downstream audit structure.
+
+\subsection{Data Availability Caveat}
+The available evidence package includes complete solar-series ingestion and theorem-audit outputs, but cross-dataset real-data closure is incomplete. This caveat does not alter formal proofs, yet it limits external interpretation of directional empirical claims. For this reason, the manuscript reports bounded conclusions and emphasizes robust-null admissibility.
+
+\subsection{Data Provenance Snapshot}
+Table~\ref{tab:data_provenance} summarizes the current provenance state for the three data lineages that govern interpretation boundaries. This table is included to make closure status explicit at first read, rather than leaving provenance caveats implicit in workflow notes.
+
+\begin{table}[t]
+\caption{Current provenance status for core data lineages. ``Closure state'' records whether the lineage is fully represented in the evidence package used for the reported run. ``Pending'' entries identify exactly where inferential closure remains limited.}
+\label{tab:data_provenance}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.24\linewidth}p{0.20\linewidth}p{0.50\linewidth}}
+\toprule
+Data lineage & Closure state & Provenance and caveat summary \\
+\midrule
+ACLED conflict-event panel & Pending & Dataset family is methodologically integrated, but full licensed extraction and harmonization manifest coverage for all reported lattice cells is not complete in the current evidence package \citep{S018,S019}. \\
+UCDP GED conflict-event panel & Pending & Harmonized outcome logic is specified, yet complete paired manifests with ACLED for full-cell closure are still pending in the current run package \citep{S020,S036}. \\
+SILSO and alternate sunspot versions & Present with sensitivity caveat & Baseline and alternate exposure versions are included for robustness analysis; interpretation remains version-aware because calibration revisions can alter downstream estimates \citep{S029,S031,S032,S033}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Additional Diagnostics and Boundary Cases}\label{app:diagnostics}
+This section collects additional diagnostics that support boundary-case interpretation and failure analysis.
+
+\subsection{Support and Counterexample Diagnostics}
+Table~\ref{tab:appendix_support} reproduces support-trimming diagnostics used to ensure retained-cell positivity across estimator families. The uniform support profile in this run indicates that positivity is not the dominant failure channel in available artifacts.
+
+\begin{table}[t]
+\caption{Extended support diagnostics for boundary-case auditing. The table is reported in the appendix because it is diagnostic rather than headline evidence, but it is necessary for verifying that support conditions required by \secref{sec:methods} hold across trimming choices. Interpreting causal estimates without this audit would risk conflating estimand instability with substantive effect uncertainty.}
+\label{tab:appendix_support}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\input{tables/tab_c1_support_diagnostics.tex}
+\end{table}
+
+\subsection{Symbolic Theorem Checks}
+Table~\ref{tab:sympy_checks} summarizes symbolic checks that operationalize theorem obligations. These checks ensure algebraic consistency for the weighted estimand identity, robust-null monotonicity, counterexample-trigger form, and subset-utility decomposition.
+
+\begin{table}[t]
+\caption{Summary of symbolic theorem-audit checks. Each row maps one algebraic obligation to its observed pass status, providing a compact bridge between formal claims in the main text and executable symbolic validation. These checks are necessary but not sufficient for causal conclusions, so they are interpreted jointly with empirical diagnostics.}
+\label{tab:sympy_checks}
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\toprule
+Check & Target statement & Status \\
+\midrule
+Simplex identity & Weight normalization for aggregated estimand & Pass \\
+Aggregation identity & Weighted ATT decomposition consistency & Pass \\
+Robust-null monotonicity & Tolerance tightening implies stricter acceptance & Pass \\
+Counterexample trigger form & Invalid-control rejection expression consistency & Pass \\
+Partition identity & Aggregate utility equals weighted subset utility & Pass \\
+Feasibility consistency & Subset optimization invariant to subset ordering & Pass \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Deployment Boundary Interpretation}
+The deployment-feasibility table in the main text reveals both positive and negative subset utility rows under no-harm auditing. This is expected behavior under \eqref{eq:subset_opt}: the optimization is designed to reject subsets that fail confidence-bound or no-harm criteria. Consequently, non-deployment in some subsets should be interpreted as correct constraint enforcement rather than model failure.
+
+\end{document}

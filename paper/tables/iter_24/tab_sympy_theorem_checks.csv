@@ -1,0 +1,7 @@
+check_id,contribution_id,status,expression,detail
+c1_simplex_identity,dmm-c1,pass,w1 + w2 + w3 - 1,Simplex normalization obligation represented symbolically; numeric audit handles equality-to-one checks.
+c1_aggregation_identity,dmm-c1,pass,0,Weighted ATT decomposition identity simplifies to zero.
+c2_robust_null_monotonicity,dmm-c2,pass,-1,Increasing tolerance delta relaxes robust-null inequality monotonically.
+c2_counterexample_trigger_form,dmm-c2,pass,"Piecewise((0, Eq(ic, 0) & Eq(vc, 0)), (vc/Abs(vc), Eq(ic, 0)), (ic/Abs(ic), Eq(vc, 0)), (ic/Abs(ic) + vc/Abs(vc), True))",Symbolic form retained; execution audit checks invalid-control rejection in lattice tables.
+c3_partition_identity,dmm-c3,pass,0,Aggregate utility equals weighted subset utility identity.
+c3_feasibility_consistency,dmm-c3,pass,0,Constrained objective remains algebraically consistent under subset re-ordering.

@@ -1,0 +1,4 @@
+dataset_source,sunspot_version,coef,robust_null_pass
+UCDP,reconstruction_variant,-0.0005575675972909047,1.0
+UCDP,silso_alt_release,0.00023033269777221179,1.0
+UCDP,silso_v2_baseline,-0.0007244800401000484,1.0

@@ -1,0 +1,36 @@
+{
+  "experiment_id": "sunspot_validation",
+  "iteration_index": 24,
+  "datasets": ["ACLED", "UCDP", "SILSO_BASELINE", "SILSO_ALT"],
+  "claims": ["dmm-c1", "dmm-c2", "dmm-c3"],
+  "seeds": {
+    "exp-c1-eventized-att-core": [101, 202, 303, 404, 505],
+    "exp-c2-robust-null-counterexample-stress": [111, 222, 333, 444, 555],
+    "exp-c3-forecast-utility-parity": [121, 242, 363, 484, 605]
+  },
+  "sweeps": {
+    "event_window": ["-24:+24", "-18:+18", "-12:+12"],
+    "support_trim_rule": [20, 30, 50],
+    "sunspot_version": ["silso_v2_baseline", "silso_alt_release", "reconstruction_variant"],
+    "lag_family": ["0-6m", "0-12m", "distributed_0-24m"],
+    "outcome_family": ["incidence", "count", "severe_threshold"],
+    "forecast_horizon": [1, 3, 6],
+    "split_strategy": ["rolling_origin", "geography_holdout", "rolling_plus_geo_holdout"],
+    "calibration_method": ["isotonic", "platt", "temperature_scaling"],
+    "decision_threshold_tau": ["top_5pct", "top_10pct", "policy_fixed"],
+    "subset_family": ["all_units", "high_fragility", "high_food_insecurity"]
+  },
+  "paths": {
+    "output_dir": "experiments/sunspot_validation/iter_24",
+    "figure_dir": "paper/figures/iter_24",
+    "table_dir": "paper/tables/iter_24",
+    "data_dir": "paper/data/iter_24",
+    "negative_results_dir": "experiments/negative_results"
+  },
+  "requirements": {
+    "math_validation_required": true,
+    "real_data_required_for_completed": true,
+    "min_baselines": 5,
+    "min_seeds": 5
+  }
+}

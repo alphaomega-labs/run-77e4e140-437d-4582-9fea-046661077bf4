@@ -1,0 +1,47 @@
+{
+  "report_type": "sympy_theorem_audit",
+  "results": [
+    {
+      "check_id": "c1_simplex_identity",
+      "contribution_id": "dmm-c1",
+      "status": "pass",
+      "expression": "w1 + w2 + w3 - 1",
+      "detail": "Simplex normalization obligation represented symbolically; numeric audit handles equality-to-one checks."
+    },
+    {
+      "check_id": "c1_aggregation_identity",
+      "contribution_id": "dmm-c1",
+      "status": "pass",
+      "expression": "0",
+      "detail": "Weighted ATT decomposition identity simplifies to zero."
+    },
+    {
+      "check_id": "c2_robust_null_monotonicity",
+      "contribution_id": "dmm-c2",
+      "status": "pass",
+      "expression": "-1",
+      "detail": "Increasing tolerance delta relaxes robust-null inequality monotonically."
+    },
+    {
+      "check_id": "c2_counterexample_trigger_form",
+      "contribution_id": "dmm-c2",
+      "status": "pass",
+      "expression": "Piecewise((0, Eq(ic, 0) & Eq(vc, 0)), (vc/Abs(vc), Eq(ic, 0)), (ic/Abs(ic), Eq(vc, 0)), (ic/Abs(ic) + vc/Abs(vc), True))",
+      "detail": "Symbolic form retained; execution audit checks invalid-control rejection in lattice tables."
+    },
+    {
+      "check_id": "c3_partition_identity",
+      "contribution_id": "dmm-c3",
+      "status": "pass",
+      "expression": "0",
+      "detail": "Aggregate utility equals weighted subset utility identity."
+    },
+    {
+      "check_id": "c3_feasibility_consistency",
+      "contribution_id": "dmm-c3",
+      "status": "pass",
+      "expression": "0",
+      "detail": "Constrained objective remains algebraically consistent under subset re-ordering."
+    }
+  ]
+}

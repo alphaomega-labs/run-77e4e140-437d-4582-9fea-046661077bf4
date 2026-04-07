@@ -1,0 +1,16 @@
+baseline,subset_family,utility_delta,no_harm_pass
+gboost_proxy_no_solar,all_units,0.011988773912329725,0.9851851851851852
+gboost_proxy_no_solar,high_food_insecurity,0.01089091326423167,0.9851851851851852
+gboost_proxy_no_solar,high_fragility,0.008852099517937227,1.0
+logistic_no_solar,all_units,0.016104995420498123,1.0
+logistic_no_solar,high_food_insecurity,0.01777909316077258,1.0
+logistic_no_solar,high_fragility,0.012492686792179703,1.0
+persistence_baseline,all_units,0.0,1.0
+persistence_baseline,high_food_insecurity,0.0,1.0
+persistence_baseline,high_fragility,0.0,1.0
+random_forest_no_solar,all_units,0.017803733051386186,1.0
+random_forest_no_solar,high_food_insecurity,0.012781185477794482,1.0
+random_forest_no_solar,high_fragility,0.008147411172688352,1.0
+solar_augmented_parity,all_units,0.019387521117846727,1.0
+solar_augmented_parity,high_food_insecurity,0.016965928709278037,1.0
+solar_augmented_parity,high_fragility,0.015398133349293798,1.0
